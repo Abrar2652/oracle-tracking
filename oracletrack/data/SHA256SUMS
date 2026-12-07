@@ -1,0 +1,10 @@
+# sha256 of the archives used for the paper (downloaded 2026-11-22; DanceTrack val 2026-12-06). Sources: scripts/download_data.sh and oracletrack/detector/YOLOX_CACHES.md.
+ac6f85e355db3f4808cd64148b1f3c33933906ebd47c63939bb7eba6974824d1  M_attr.zip
+7b486bb2af5cfedbfabc020511ff933a3edbf12182ce4985eec1a210f20f9e06  MOT17.zip
+1e565da8c2a035bf1e56b1322de76c74b73702ea3b0f918f45debf69c2b26799  UAV-benchmark-MOTD_v1.0.zip
+e82675c938e4e6bd65b4533dba2fb6a028e3e60bd3577cc2f3031504bd585b08  UAV-benchmark-M.zip
+758abe40bf20246e7e778ac61eaa557cf004b034b6e68e85006e5add68e17eb5  VisDrone2019-MOT-test-dev.zip
+566d08fb53fff4e539f386f5a408ccf17854fd53814dc756bdede2de1dbb4014  VisDrone2019-MOT-train.zip
+e53571990dfc79229e0a8ae10264bc4fa604a027c44b06e3a097417e4fa55705  VisDrone2019-MOT-val.zip
+ebcf0e3d44e4f50b5357d24817e5db485d777633d1b8ca9e8380d1c8437dbdd7  MOT20.zip
+90ba30973761ce0b81a9654c11086d87537392475ac8bc666d842e645641277c  dancetrack/val.zip

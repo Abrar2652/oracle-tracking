@@ -10,7 +10,7 @@ All converters write one internal layout (`oracletrack/data/convert.py` docstrin
 | VisDrone2019-MOT | Hugging Face mirror `vanthanh/VisDrone2019-MOT` (unofficial copy of the three official zips) | The official Google Drive links in the `VisDrone/VisDrone-Dataset` README returned "Too many users have viewed or downloaded this file recently" on 2026-11-22. Archive sizes match the README (7.53 / 1.48 / 2.14 GB). Academic use only |
 | UAVDT (UAV-benchmark-M + MOTD toolkit v1.0) | Hugging Face mirror `vanthanh/UAVDT-Benchmark-M` (unofficial) | The Google Drive file ids tried for the official copy could not be retrieved. Academic use only |
 
-SHA-256 of every archive is in `<datasets>/downloads/SHA256SUMS`.
+SHA-256 of every archive is in `SHA256SUMS` next to this file (check a fresh download with `sha256sum -c`).
 
 ## MOT17
 
@@ -57,7 +57,7 @@ Confirmed against the official toolkit shipped in the archive (`UAV-benchmark-MO
 
 ## DanceTrack (validation set only)
 
-- Source: `val.zip` from the HuggingFace dataset `noahcao/dancetrack` linked in the official DanceTrack README (sha256 in `datasets/downloads/SHA256SUMS`), extracted to `datasets/DanceTrack/val`: 25 sequences, 25,508 frames (19 at 1920 x 1080, 5 at 1280 x 720, 1 at 1440 x 1080 per `seqinfo.ini`), images `img1/%08d.jpg` from 1.
+- Source: `val.zip` from the HuggingFace dataset `noahcao/dancetrack` linked in the official DanceTrack README (sha256 in `SHA256SUMS` next to this file), extracted to `datasets/DanceTrack/val`: 25 sequences, 25,508 frames (19 at 1920 x 1080, 5 at 1280 x 720, 1 at 1440 x 1080 per `seqinfo.ini`), images `img1/%08d.jpg` from 1.
 - `gt/gt.txt` is MOTChallenge format `frame,id,x,y,w,h,1,1,1`; all 225,148 rows have flag 1, class 1, visibility 1. Identities start at 0. Rows are copied unchanged (plus a tenth column -1, as for MOT17).
 - Evaluation: TrackEval MotChallenge2DBox with preprocessing on (its default, which the official DanceTrack command uses); with these flags it removes nothing.
 - Splits: no training split (the released OC-SORT detector is used). Sorted sequence names, indices 0, 2, 4, ... = `val_tune` (13 sequences, 14,554 frames), the others = `val_report` (12 sequences, 10,954 frames), in `oracletrack/data/dancetrack_splits.json`. `val_report` is the reported split.
