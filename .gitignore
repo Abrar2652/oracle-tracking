@@ -5,6 +5,8 @@ results/**/raw/
 *.pt
 __pycache__/
 *.log
-results/**/weights/
+results/**/weights/last.pt
 results/**/coco_predictions.json
 *.npz
+!results/detector/*/yolo11s_s0/weights/best.pt
+!results/models/**/gcn.pt

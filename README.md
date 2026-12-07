@@ -1,6 +1,6 @@
 # Where Does an Online Tracker Lose Identity? Code and stored results
 
-Anonymous release for double-blind review. It contains the parity tracker (Base), every oracle switch, the rebuilt feature-averaging graph tracker (GCN-Track) with its no-graph control, the baseline wrappers, the pre-registration with its three addenda, the reported-split access log, and the stored metrics behind every table and figure.
+Anonymous release for double-blind review. It contains the parity tracker (Base), every oracle switch, the rebuilt feature-averaging graph tracker (GCN-Track) with its no-graph control, the baseline wrappers, the pre-registration with its three addenda, the reported-split access log, the trained weights, and the stored metrics behind every table and figure.
 
 ## Layout
 
@@ -9,7 +9,7 @@ Anonymous release for double-blind review. It contains the parity tracker (Base)
 - `baselines/run.py`: SORT and the BoxMOT trackers on the shared cached detections.
 - `scripts/phase2_*.py`: every experiment of the paper (tuning, oracles, reported-split runs, bootstrap, review analyses); each docstring lists its stages and outputs. `scripts/pipeline.py`: graph-tracker training, tuning and evaluation. `scripts/paper_figures.py`: all figures.
 - `PREREGISTRATION.md` (original plus three addenda) and `TEST_ACCESS_LOG.md`: the hypotheses and every evaluation on a reported split.
-- `results/`: stored metrics (`metrics.json`, `config.json` per run), summaries and tables (`results/tables/phase2_*.csv`). Raw tracker outputs, detection caches and weights are not included.
+- `results/`: stored metrics (`metrics.json`, `config.json` per run), summaries and tables (`results/tables/phase2_*.csv`), the four fine-tuned YOLO11s detectors (`results/detector/<dataset>/yolo11s_s0/weights/best.pt`) and every graph-tracker checkpoint (`results/models/**/gcn.pt`). Raw tracker outputs and detection caches are not included; the caches are rebuilt from the included detectors (below).
 
 ## Setup
 
@@ -26,4 +26,11 @@ Runs used one node with 8 × RTX A5000 and 40 CPU cores; detector and graph-trac
 
 - Figures from stored results: `python scripts/paper_figures.py` (writes `results/figures/paper/`).
 - Contrasts and hypothesis outcomes from stored results: `python scripts/phase2_review2.py contrasts`, `python scripts/phase2_reported_oracles.py`, `python scripts/phase2_review3.py contrasts`.
-- Full runs need the datasets, the YOLO11s detectors (`oracletrack/detector/train.py`) and the detection caches (`oracletrack/detector/cache.py`); then e.g. `python scripts/phase2_base.py oracles_tuned` re-tunes every oracle on the tuning splits (CPU only).
+- Detection caches from the included detectors (one GPU, about 20 s for the MOT17 tuning split; the rebuilt cache matched the original bit for bit in our check):
+  ```
+  for ds in mot17 mot20; do python -m oracletrack.detector.cache $ds train_a tune val_half --weights results/detector/$ds/yolo11s_s0/weights/best.pt; done
+  python -m oracletrack.detector.cache uavdt train val test --weights results/detector/uavdt/yolo11s_s0/weights/best.pt
+  python -m oracletrack.detector.cache visdrone train val test-dev --weights results/detector/visdrone/yolo11s_s0/weights/best.pt
+  ```
+  The YOLOX caches of the generality check use the published detectors listed in `oracletrack/detector/YOLOX_CACHES.md`. Retraining the detectors instead: `oracletrack/detector/train.py`.
+- Full runs then, e.g., `python scripts/phase2_base.py oracles_tuned` re-tunes every oracle on the tuning splits (CPU only).
