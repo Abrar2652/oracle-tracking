@@ -1,10 +1,13 @@
-"""House style for every paper figure, following the scientific-figure-making skill (figures4papers).
+"""House style for every paper figure, taken from the figures4papers demo scripts (github.com/ChenLiu-1996/figures4papers).
 
-Implements the skill's API (references/api.md): PALETTE, DEFAULT_COLORS, FigureStyle, apply_publication_style,
-finalize_figure, make_grouped_bar, annotate_bars, plus legend_panel for the dedicated legend axis.
-Rules kept here so every figure shares them: sans-serif (Arial/Helvetica, DejaVu Sans fallback), top/right spines
-off, frameless legends placed in their own panel (never over data), black bar edges, values printed on bars,
-tightened y-limits, tight_layout(pad=2), PNG + PDF at 300 dpi.
+Conventions copied from figure_MACL/plot_exp_sub.py and figure_ImmunoStruct/plot_bars.py:
+- rcParams: Helvetica/Arial (Liberation Sans is the metric clone installed here), top/right spines off, frameless legends;
+  large canvas with 24-32 pt text, spines 3 pt, ticks length 8 width 2.
+- Bars: width 0.7, edgecolor 'none'; pastel fills for comparison items, one saturated blue for the item the figure is about;
+  error bars black with capsize 5.
+- Values printed in one row at a fixed height above the tallest bar (annotate_row); regular-weight panel titles.
+- Reference lines: black dashed (0, (8, 4)); firebrick and burnt orange for secondary references.
+- One legend row below the panels, spanning the width (legend_panel); PNG + PDF at 300 dpi.
 """
 from dataclasses import dataclass
 from pathlib import Path
@@ -15,35 +18,58 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
 PALETTE = {
-    "blue_main": "#0F4D92", "blue_secondary": "#3775BA",
-    "green_1": "#DDF3DE", "green_2": "#AADCA9", "green_3": "#8BCF8B",
-    "red_1": "#F6CFCB", "red_2": "#E9A6A1", "red_strong": "#B64342",
-    "neutral": "#CFCECE", "highlight": "#FFD700",
-    "teal": "#42949E", "violet": "#9A4D8E",
+    # saturated: the item a figure is about (MACL '#0F4D92', '#6F94BE'; ImmunoStruct '#3775BA')
+    "blue_main": "#0F4D92", "blue_mid": "#6F94BE", "blue_secondary": "#3775BA",
+    # pastel comparison fills (MACL METHOD_STYLES, ImmunoStruct colors)
+    "gray": "#DADADA", "green": "#C4E8BD", "pink": "#F3CEC7", "lilac": "#DFC2E0", "cyan": "#B5DFE2", "light_blue": "#B7CAE2",
+    "yellow": "#F4EEAC", "tan": "#DAA87C", "green_1": "#DDF3DE", "green_2": "#AADCA9", "green_3": "#8BCF8B",
+    "neutral": "#CFCECE",
+    # saturated accents from the repo's skill palette (scientific-figure-making/references/api.md), for marks drawn on photographs
+    "teal": "#42949E", "violet": "#9A4D8E", "red_strong": "#B64342", "red_2": "#E9A6A1",
+    # references (MACL REFERENCE_STYLES)
+    "firebrick": "#B22222", "orange": "#C65D00", "black": "#000000",
     "gray_dark": "#4D4D4D",
 }
-DEFAULT_COLORS = [PALETTE[k] for k in ("blue_main", "green_3", "red_strong", "teal", "violet", "neutral")]
-EDGE = dict(edgecolor="black", linewidth=2.0)
+DASH = (0, (8, 4))
+EDGE = dict(edgecolor="none", linewidth=0)
+ERR = dict(fmt="none", ecolor="k", capsize=5, elinewidth=2, capthick=2)
+BAR_W = 0.7
 
 
 @dataclass(frozen=True)
 class FigureStyle:
     font_size: int = 24
     axes_linewidth: float = 3.0
+    title_size: int = 30
     use_tex: bool = False
-    font_family: tuple = ("Arial", "Helvetica", "DejaVu Sans", "sans-serif")
+    font_family: tuple = ("Helvetica", "Arial", "Liberation Sans", "DejaVu Sans", "sans-serif")
+
+
+def _register_sans_fonts():
+    """Helvetica/Arial or their metric clone Liberation Sans, if installed in a standard font folder; matplotlib's cache
+    misses per-user folders, so the files are added explicitly. Falls back to DejaVu Sans when none is present."""
+    from matplotlib import font_manager as fm
+    dirs = [Path.home() / ".local/share/fonts", Path.home() / ".fonts", Path("/usr/share/fonts"), Path("/usr/local/share/fonts"),
+            Path("/Library/Fonts"), Path.home() / "Library/Fonts"]
+    for f in fm.findSystemFonts(fontpaths=[str(d) for d in dirs if d.exists()]):
+        if any(k in Path(f).name.lower() for k in ("helvetica", "arial", "liberationsans-")):
+            try:
+                fm.fontManager.addfont(f)
+            except Exception:
+                pass
 
 
 def apply_publication_style(style=None):
     s = style or FigureStyle()
+    _register_sans_fonts()
     plt.rcParams.update({
         "font.family": "sans-serif", "font.sans-serif": list(s.font_family), "font.size": s.font_size,
         "axes.spines.right": False, "axes.spines.top": False, "axes.linewidth": s.axes_linewidth,
-        "xtick.major.width": s.axes_linewidth * 0.8, "ytick.major.width": s.axes_linewidth * 0.8,
-        "xtick.major.size": 7, "ytick.major.size": 7,
+        "xtick.major.width": 2, "ytick.major.width": 2, "xtick.major.size": 8, "ytick.major.size": 8,
         "legend.frameon": False, "text.usetex": s.use_tex,
         "svg.fonttype": "none", "pdf.fonttype": 42, "ps.fonttype": 42,
-        "axes.titleweight": "bold", "axes.titlepad": 14,
+        "axes.titleweight": "normal", "axes.titlesize": s.title_size, "axes.titlepad": 18,
+        "axes.labelpad": 12,
     })
 
 
@@ -59,32 +85,23 @@ def finalize_figure(fig, out_path, formats=("png", "pdf"), dpi=300, pad=2.0, clo
     return saved
 
 
-def annotate_bars(ax, bars, fmt="{:.1f}", fontsize=None, padding=3, values=None):
-    vals = values if values is not None else [b.get_height() for b in bars]
-    for b, v in zip(bars, vals):
-        ax.annotate(fmt.format(v), (b.get_x() + b.get_width() / 2, b.get_y() + b.get_height()), xytext=(0, padding),
-                    textcoords="offset points", ha="center", va="bottom", fontsize=fontsize or plt.rcParams["font.size"] * 0.8)
-
-
-def make_grouped_bar(ax, categories, series, labels, ylabel="Value", colors=None, hatches=None, annotate=False, fmt="{:.1f}", width=0.8):
-    series = [np.asarray(s, float) for s in series]
-    for s in series:
-        assert s.ndim == 1 and len(s) == len(categories), "each series must align with categories"
-    colors = colors or DEFAULT_COLORS; k = len(series); w = width / k; x = np.arange(len(categories))
-    last = None
-    for i, (s, lab) in enumerate(zip(series, labels)):
-        last = ax.bar(x - width / 2 + w * (i + 0.5), s, w, label=lab, color=colors[i % len(colors)],
-                      hatch=(hatches[i] if hatches else None), **EDGE)
-        if annotate:
-            annotate_bars(ax, last, fmt)
-    ax.set_xticks(x); ax.set_xticklabels(categories); ax.set_ylabel(ylabel)
-    return last
+def annotate_row(ax, bars, values, fmt="{:.1f}", label_y=None, fontsize=None, gap_frac=0.08):
+    """MACL convention: every value printed in one row at a fixed height above the tallest bar. Returns the row height."""
+    tops = [b.get_y() + b.get_height() for b in bars]
+    lo = ax.get_ylim()[0]
+    if label_y is None:
+        label_y = max(tops) + gap_frac * (max(tops) - lo)
+    for b, v in zip(bars, values):
+        ax.text(b.get_x() + b.get_width() / 2, label_y, fmt.format(v), ha="center", va="bottom",
+                fontsize=fontsize or plt.rcParams["font.size"] * 0.9, zorder=4)
+    return label_y
 
 
 def legend_panel(ax, handles, labels, ncol=1, loc="center", fontsize=None, title=None):
-    """Dedicated legend axis (skill pattern): the legend never covers data."""
+    """Dedicated legend axis below the panels: the legend never covers data (MACL fig.legend at lower center)."""
     ax.set_axis_off()
-    ax.legend(handles, labels, loc=loc, ncol=ncol, fontsize=fontsize, title=title, handlelength=1.6, borderaxespad=0)
+    ax.legend(handles, labels, loc=loc, ncol=ncol, fontsize=fontsize, title=title, handlelength=1.5, columnspacing=1.2,
+              borderaxespad=0)
 
 
 def patch(color, hatch=None):

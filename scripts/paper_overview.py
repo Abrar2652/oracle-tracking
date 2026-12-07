@@ -2,7 +2,7 @@
 
 Every box in the image panels is real: YOLO11s detections from the cache, Base output (run here at Base's selected MOT17
 setting), and annotations. Gains in step 4 are the stored re-tuned oracle gains on the tuning splits, one marker per
-benchmark (never pooled). Style: scripts/figstyle.py (figures4papers).
+benchmark (never pooled). Style: scripts/figstyle.py (figures4papers demo conventions).
 Usage: python scripts/paper_overview.py  -> results/figures/paper/fig_overview.{png,pdf}
 """
 import glob, json, sys
@@ -25,7 +25,7 @@ DS, SPLIT, SEQ = "mot17", "tune", "MOT17-09"
 OUT = ROOT / "results" / "figures" / "paper"
 P2 = ROOT / "results" / "phase2"
 BLUE, BLUE2 = PALETTE["blue_main"], PALETTE["blue_secondary"]
-CRIMSON, AMBER, PLUM, TEAL, GREEN = PALETTE["red_strong"], "#E08A00", PALETTE["violet"], PALETTE["teal"], "#3E9A47"
+CRIMSON, AMBER, PLUM, TEAL, GREEN = PALETTE["firebrick"], PALETTE["orange"], PALETTE["violet"], PALETTE["teal"], PALETTE["green_3"]
 INK = "#272727"
 TRACK_COLORS = ["#0F4D92", "#B64342", "#E08A00", "#9A4D8E", "#42949E", "#3E9A47", "#C2185B", "#5D4037", "#3775BA", "#7CB342"]
 
@@ -58,7 +58,7 @@ def rect(ax, x, y, w, h, color, ls="-", lw=2.2, label=None, fs=9.5, pos="in"):
     ax.add_patch(Rectangle((x, y), w, h, fill=False, ec=color, lw=lw, ls=ls))
     if label is not None:
         ty, va = (y + 5, "top") if pos == "in" else ((y + h - 5, "bottom") if pos == "inbottom" else (y - 5, "bottom"))
-        ax.text(x + 4, ty, label, color="white", fontsize=fs, fontweight="bold", va=va, ha="left", clip_on=True,
+        ax.text(x + 4, ty, label, color=INK if color == GREEN else "white", fontsize=fs, fontweight="bold", va=va, ha="left", clip_on=True,
                 bbox=dict(boxstyle="round,pad=0.15", fc=color, ec="none"))
 
 
@@ -69,7 +69,7 @@ def badge(fig, x, y, n, color=BLUE):
 
 def step_title(fig, x, y, n, text, color=BLUE):
     badge(fig, x, y, n, color)
-    fig.text(x + 0.016, y, text, ha="left", va="center", fontsize=14, fontweight="bold", color=INK)
+    fig.text(x + 0.016, y, text, ha="left", va="center", fontsize=14, color=INK)
 
 
 def arrow(fig, x0, x1, y):
@@ -112,8 +112,8 @@ def main():
     step_title(fig, 0.018, top, 1, "Detect")
     cx = 0.008 + w / 2
     fig.text(cx, 0.365, "YOLO11s boxes, cached once,\nshared by every tracker", ha="center", va="top", fontsize=10.5, color=INK)
-    fig.text(cx, 0.235, "solid: score ≥ θ (first pass)", ha="center", color=BLUE, fontsize=10, fontweight="bold")
-    fig.text(cx, 0.185, "dashed: low score (second pass)", ha="center", color=AMBER, fontsize=10, fontweight="bold")
+    fig.text(cx, 0.235, "solid: score ≥ θ (first pass)", ha="center", color=BLUE, fontsize=10)
+    fig.text(cx, 0.185, "dashed: low score (second pass)", ha="center", color=AMBER, fontsize=10)
     x2 = 0.008 + w + 0.026
     arrow(fig, 0.008 + w + 0.004, x2 - 0.004, yb + hb / 2)
 
@@ -194,7 +194,7 @@ def main():
     labels = [("C  camera", "registered motion"), ("B  position", "lost track → annotation"), ("R  real / false", "boxes on objects"),
               ("A$_{ids}$  identities", "box joins its track"), ("A  admission", "low score may join"), ("A$_{ids}$ in gate", "only where Base could")]
     for a, (t1, t2) in zip(cards, labels):
-        a.text(0.5, -0.03, t1, transform=a.transAxes, ha="center", va="top", fontsize=10.5, fontweight="bold", color=INK)
+        a.text(0.5, -0.03, t1, transform=a.transAxes, ha="center", va="top", fontsize=10.5, color=INK)
         a.text(0.5, -0.135, t2, transform=a.transAxes, ha="center", va="top", fontsize=9.3, color=PALETTE["gray_dark"])
     x4 = x3 + 3 * cw + 2 * gap + 0.012
     arrow(fig, x4 - 0.008, x4 + 0.012, yb + hb / 2)
@@ -208,7 +208,7 @@ def main():
     for t in yy:
         ax.axhline(t, color=PALETTE["neutral"], lw=0.8, zorder=1)
     for d, vals in gg.items():
-        ax.scatter(vals, yy, marker=mk[d][0], s=40, color=mk[d][1], edgecolor="black", linewidth=0.7, zorder=3, label=mk[d][2])
+        ax.scatter(vals, yy, marker=mk[d][0], s=40, color=mk[d][1], edgecolor="none", zorder=3, label=mk[d][2])
     ax.axvline(0, color=INK, lw=1.1)
     ax.set_yticks(yy); ax.set_yticklabels(names, fontsize=10)
     ax.set_xlim(-0.8, 8.6); ax.set_xticks([0, 2, 4, 6, 8]); ax.tick_params(labelsize=9.5, length=3)
@@ -218,12 +218,12 @@ def main():
 
     # 5 reported splits, once, under pre-registration
     badge(fig, x4 + 0.022, 0.155, 5, CRIMSON)
-    fig.text(x4 + 0.038, 0.155, "Reported splits run once", ha="left", va="center", fontsize=12.5, fontweight="bold", color=INK)
+    fig.text(x4 + 0.038, 0.155, "Reported splits run once", ha="left", va="center", fontsize=12.5, color=INK)
     hold = [True] * 16; hold[1] = False; hold[5] = False
     tw = (0.985 - x4 - 0.012) / 16
     for i, h in enumerate(hold):
-        fig.patches.append(FancyBboxPatch((x4 + 0.012 + i * tw, 0.065), tw * 0.82, 0.04, boxstyle="round,pad=0.0015", transform=fig.transFigure,
-                                          fc=PALETTE["green_3"] if h else PALETTE["red_2"], ec="black", lw=0.6))
+        fig.patches.append(FancyBboxPatch((x4 + 0.012 + i * tw, 0.065), tw * 0.7, 0.04, boxstyle="round,pad=0,rounding_size=0.003", transform=fig.transFigure,
+                                          fc=PALETTE["green_3"] if h else PALETTE["firebrick"], ec="none"))
     fig.text(x4 + 0.012, 0.035, "16 pre-registered predictions: 14 hold, 2 fail", ha="left", va="center", fontsize=9.3, color=INK)
     OUT.mkdir(parents=True, exist_ok=True)
     finalize_figure(fig, OUT / "fig_overview", tight=False)
