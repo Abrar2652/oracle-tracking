@@ -22,7 +22,7 @@ OUT = ROOT / "results" / "phase2" / "smoke_yolox"
 TUNING = {"mot17": "tune", "dancetrack": "val_tune"}
 REPORTED = {"mot17": "val_half", "dancetrack": "val_report"}
 CHECKS = [("mot17", "tune", "yolo11s"), ("mot17", "tune", "yolox_x_ablation"), ("dancetrack", "val_tune", "yolox_x_dance")]
-# Base = the components kept in Step 2 (PHASE2_LOG.md 2026-12-03, results/phase2/base/selected.json): Kalman, second
+# Base = the components kept in Step 2 (results/phase2/base/selected.json): Kalman, second
 # pass, no appearance, confirmation, duplicate removal, cost-limited solver. Thresholds: BaseCfg defaults
 # (det_high 0.5, det_low 0.1, match 0.8, buffer 30), not tuned for the new detections.
 BASE = dict(motion="kalman", second_pass=True, app="none", confirm=True, dedup=True, score_fuse=False, solver="limit")

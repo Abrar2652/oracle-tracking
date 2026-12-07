@@ -43,7 +43,7 @@ CONFIGS = {
 }
 
 
-# Base = the components that passed the keep rule in the component study (PHASE2_LOG.md). The second study
+# Base = the components that passed the keep rule in the component study (results/phase2/base/selected.json). The second study
 # measures every kept component against its removal, and every rejected one against its addition, around Base.
 BASE = dict(motion="kalman", second_pass=True, app="none", confirm=True, dedup=True, score_fuse=False, solver="limit")
 BASE_CONFIGS = {

@@ -8,7 +8,7 @@ Anonymous release for double-blind review. It contains the parity tracker (Base)
 - `oracletrack/tracker/gcn_tracker.py`, `oracletrack/graph/`, `oracletrack/train/`: the rebuilt graph tracker and its training.
 - `baselines/run.py`: SORT and the BoxMOT trackers on the shared cached detections.
 - `scripts/phase2_*.py`: every experiment of the paper (tuning, oracles, reported-split runs, bootstrap, review analyses); each docstring lists its stages and outputs. `scripts/pipeline.py`: graph-tracker training, tuning and evaluation. `scripts/paper_figures.py`: all figures.
-- `PREREGISTRATION.md`, `TEST_ACCESS_LOG.md`, `PHASE2_LOG.md`: hypotheses, every reported-split evaluation, and the dated analysis record.
+- `PREREGISTRATION.md` (original plus three addenda) and `TEST_ACCESS_LOG.md`: the hypotheses and every evaluation on a reported split.
 - `results/`: stored metrics (`metrics.json`, `config.json` per run), summaries and tables (`results/tables/phase2_*.csv`). Raw tracker outputs, detection caches and weights are not included.
 
 ## Setup
@@ -20,7 +20,7 @@ scripts/download_data.sh data                                        # MOT17, MO
 python -m oracletrack.data.convert <dataset>                         # internal layout; OT_DATA overrides ./data
 ```
 
-See `ENVIRONMENT.md` for hardware and `oracletrack/data/README.md` for splits and evaluation rules.
+Runs used one node with 8 × RTX A5000 and 40 CPU cores; detector and graph-tracker training used the GPUs, every Phase 2 run uses CPU only from cached detections. Splits and evaluation rules: `oracletrack/data/README.md`; published YOLOX detectors: `oracletrack/detector/YOLOX_CACHES.md`.
 
 ## Reproduce
 
