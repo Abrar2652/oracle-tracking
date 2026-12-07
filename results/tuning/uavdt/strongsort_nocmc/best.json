@@ -1,0 +1,25 @@
+{
+ "method": "strongsort_nocmc",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g21",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 10
+  },
+  "HOTA": 61.724236878289,
+  "MOTA": 70.27186065670237,
+  "IDF1": 74.45504146851984,
+  "AssA": 63.6110482255088,
+  "DetA": 60.14442882286377,
+  "IDSW": 830
+ }
+}

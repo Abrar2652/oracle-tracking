@@ -1,0 +1,13 @@
+Method,Seed,HOTA,AssA,MOTA,IDF1,IDSW
+"GCN-Track (P), buffer chosen on val",0,44.2,49.2,35.8,53.1,3018
+"GCN-Track (P), buffer chosen on val",1,43.3,47.1,35.7,51.3,3388
+"GCN-Track (P), buffer chosen on val",2,3.8,0.4,-25.5,0.3,211801
+"GCN-Track (P, paper-faithful)",0,43.5,47.6,35.5,51.3,3941
+"GCN-Track (P, paper-faithful)",1,42.7,45.9,35.4,49.6,4295
+"GCN-Track (P, paper-faithful)",2,3.8,0.4,-25.5,0.3,211801
+"GCN-Track (S), buffer chosen on val",0,43.3,47.4,32.1,51.2,3722
+"GCN-Track (S), buffer chosen on val",1,43.3,47.3,32.1,51.1,3711
+"GCN-Track (S), buffer chosen on val",2,43.3,47.3,32.1,51.2,3678
+"GCN-Track (S, identity-supervised)",0,43.0,46.6,31.8,50.1,4635
+"GCN-Track (S, identity-supervised)",1,42.9,46.3,31.8,49.9,4643
+"GCN-Track (S, identity-supervised)",2,43.0,46.6,31.8,50.1,4637

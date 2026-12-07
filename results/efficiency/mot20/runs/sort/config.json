@@ -1,0 +1,21 @@
+{
+ "dataset": "mot20",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "keep_raw": false,
+ "exp": "efficiency/mot20/runs",
+ "run_id": "sort",
+ "method": "sort",
+ "params": {
+  "det": 0.4,
+  "match": 0.4,
+  "buffer": 30
+ },
+ "force": true,
+ "threads": 1,
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.4,
+  "buffer": 30
+ }
+}

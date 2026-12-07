@@ -1,0 +1,1094 @@
+{
+ "visdrone": {
+  "base": {
+   "HOTA": 40.875343463015525,
+   "AssA": 59.78640513755025,
+   "DetA": 28.2619197868273,
+   "IDF1": 46.35480629675114,
+   "MOTA": 27.08170989647111,
+   "IDSW": 178,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 36
+  },
+  "Cgt": {
+   "HOTA": 42.985519663452806,
+   "AssA": 60.31838967184589,
+   "DetA": 31.069672022366586,
+   "IDF1": 50.32669883393647,
+   "MOTA": 25.65957920516531,
+   "IDSW": 226,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_gt_median",
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "Cimg": {
+   "HOTA": 43.02611946616698,
+   "AssA": 63.05736373957123,
+   "DetA": 29.66729184719204,
+   "IDF1": 49.62660432793327,
+   "MOTA": 28.566458866748302,
+   "IDSW": 74,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "B": {
+   "HOTA": 43.6471950376936,
+   "AssA": 62.63019190381036,
+   "DetA": 30.81362256167555,
+   "IDF1": 51.987591327490634,
+   "MOTA": 25.747244795725262,
+   "IDSW": 383,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_lost",
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "Ball": {
+   "HOTA": 44.59002000576236,
+   "AssA": 63.417919255752366,
+   "DetA": 31.72930556565089,
+   "IDF1": 54.128284442027265,
+   "MOTA": 29.046532338862296,
+   "IDSW": 140,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_all",
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "B_on_C": {
+   "HOTA": 44.881478450656275,
+   "AssA": 64.81493363419361,
+   "DetA": 31.46735755259066,
+   "IDF1": 53.87071761478752,
+   "MOTA": 26.230101302460202,
+   "IDSW": 211,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_lost",
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "Ball_on_C": {
+   "HOTA": 44.433358417281596,
+   "AssA": 63.45242617304593,
+   "DetA": 31.488150961326696,
+   "IDF1": 54.02086548760637,
+   "MOTA": 28.01263497717912,
+   "IDSW": 130,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_all",
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "cam_test": {
+   "HOTA": 43.037078878822435,
+   "AssA": 63.0736241063544,
+   "DetA": 29.67591502253339,
+   "IDF1": 49.65409405369042,
+   "MOTA": 28.578982522542578,
+   "IDSW": 73,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "image",
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "A_ids": {
+   "HOTA": 46.157518956606964,
+   "AssA": 67.884402835851,
+   "DetA": 31.727833667241246,
+   "IDF1": 56.044387622939176,
+   "MOTA": 27.01352554825782,
+   "IDSW": 144,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt_ids",
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 10
+   },
+   "n_settings": 36
+  },
+  "A": {
+   "HOTA": 48.820205689992676,
+   "AssA": 69.17820423045431,
+   "DetA": 34.85686673858057,
+   "IDF1": 61.405810985967655,
+   "MOTA": 33.360236001335856,
+   "IDSW": 23,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt",
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 36
+  }
+ },
+ "mot17": {
+  "base": {
+   "HOTA": 62.28955859866691,
+   "AssA": 72.62928691982425,
+   "DetA": 54.55046105347014,
+   "IDF1": 73.51936471318929,
+   "MOTA": 62.04977339588137,
+   "IDSW": 68,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "Cgt": {
+   "HOTA": 62.57437184040256,
+   "AssA": 72.09657894357645,
+   "DetA": 55.66232789723483,
+   "IDF1": 74.31417236431163,
+   "MOTA": 61.15130794307069,
+   "IDSW": 76,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_gt_median",
+    "det_high": 0.5,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "Cimg": {
+   "HOTA": 62.82332341103053,
+   "AssA": 73.56819457781364,
+   "DetA": 54.770397144344464,
+   "IDF1": 74.90032781075574,
+   "MOTA": 62.48707958972728,
+   "IDSW": 58,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "B": {
+   "HOTA": 62.74737786942053,
+   "AssA": 73.75001085120351,
+   "DetA": 54.45204179761408,
+   "IDF1": 75.11195849776084,
+   "MOTA": 62.11338156953169,
+   "IDSW": 64,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "Ball": {
+   "HOTA": 64.34238162803429,
+   "AssA": 76.5271652869453,
+   "DetA": 55.02983233023138,
+   "IDF1": 77.94743205122464,
+   "MOTA": 64.70541464578197,
+   "IDSW": 34,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_all",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "B_on_C": {
+   "HOTA": 62.983817640179026,
+   "AssA": 73.98925941381584,
+   "DetA": 54.68588670162271,
+   "IDF1": 75.7025086428508,
+   "MOTA": 62.717659219209665,
+   "IDSW": 57,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "Ball_on_C": {
+   "HOTA": 64.3190898844501,
+   "AssA": 76.47577615788454,
+   "DetA": 55.0292604803632,
+   "IDF1": 77.96079133470593,
+   "MOTA": 64.66565953725055,
+   "IDSW": 34,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_all",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "cam_test": {
+   "HOTA": 62.774926871173605,
+   "AssA": 73.49450033888584,
+   "DetA": 54.74377300165276,
+   "IDF1": 74.9457268175978,
+   "MOTA": 62.439373459489545,
+   "IDSW": 57,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "image",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "A_ids": {
+   "HOTA": 65.22137224715635,
+   "AssA": 77.78146428120334,
+   "DetA": 55.66981954001678,
+   "IDF1": 80.33560566334556,
+   "MOTA": 64.43507990776814,
+   "IDSW": 19,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt_ids",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "n_settings": 36
+  },
+  "A": {
+   "HOTA": 66.09251844675117,
+   "AssA": 78.10646139827824,
+   "DetA": 56.97464585813085,
+   "IDF1": 82.14531680440771,
+   "MOTA": 67.14637830961279,
+   "IDSW": 12,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt",
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 36
+  }
+ },
+ "mot20": {
+  "base": {
+   "HOTA": 71.50677351304483,
+   "AssA": 72.12785170514492,
+   "DetA": 71.0716069564859,
+   "IDF1": 88.39627883122249,
+   "MOTA": 86.95688225538973,
+   "IDSW": 186,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "Cgt": {
+   "HOTA": 71.57430140934375,
+   "AssA": 72.27539090694525,
+   "DetA": 71.05927202649166,
+   "IDF1": 88.59315950395958,
+   "MOTA": 86.93845586880413,
+   "IDSW": 187,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_gt_median",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "Cimg": {
+   "HOTA": 71.43090328594582,
+   "AssA": 72.00444701858886,
+   "DetA": 71.04229146443488,
+   "IDF1": 88.3672558386916,
+   "MOTA": 86.9393771881334,
+   "IDSW": 190,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "B": {
+   "HOTA": 72.66477261047902,
+   "AssA": 74.1728455854305,
+   "DetA": 71.35216251767783,
+   "IDF1": 90.70040222434336,
+   "MOTA": 87.02413856642713,
+   "IDSW": 171,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "Ball": {
+   "HOTA": 72.37561863467174,
+   "AssA": 73.56969861521662,
+   "DetA": 71.38074794398378,
+   "IDF1": 89.53728319741607,
+   "MOTA": 86.97162336465819,
+   "IDSW": 252,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_all",
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "B_on_C": {
+   "HOTA": 72.42972608878499,
+   "AssA": 73.67541729727677,
+   "DetA": 71.37425483102284,
+   "IDF1": 90.30242012081608,
+   "MOTA": 87.0296664824028,
+   "IDSW": 174,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "Ball_on_C": {
+   "HOTA": 72.36781767901512,
+   "AssA": 73.55013093929038,
+   "DetA": 71.38443036568547,
+   "IDF1": 89.50835619737532,
+   "MOTA": 86.97162336465819,
+   "IDSW": 254,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_all",
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 36
+  },
+  "cam_test": {
+   "HOTA": 71.57454121146674,
+   "AssA": 72.28733473467521,
+   "DetA": 71.04750630684904,
+   "IDF1": 88.6299867542123,
+   "MOTA": 86.94490510410908,
+   "IDSW": 183,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "image",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "A_ids": {
+   "HOTA": 74.82304382988708,
+   "AssA": 78.0806683298312,
+   "DetA": 71.84694025252692,
+   "IDF1": 93.6641159734196,
+   "MOTA": 87.72802653399668,
+   "IDSW": 21,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt_ids",
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 36
+  },
+  "A": {
+   "HOTA": 75.65138032037204,
+   "AssA": 78.72127891131431,
+   "DetA": 72.85411347060902,
+   "IDF1": 94.62402033467485,
+   "MOTA": 89.4960383268841,
+   "IDSW": 12,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt",
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 36
+  }
+ },
+ "uavdt": {
+  "base": {
+   "HOTA": 65.1172453457774,
+   "AssA": 69.43989634412385,
+   "DetA": 61.25853377132151,
+   "IDF1": 80.5873401545278,
+   "MOTA": 71.72615544982263,
+   "IDSW": 280,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "Cgt": {
+   "HOTA": 64.55414478831217,
+   "AssA": 68.36859964167982,
+   "DetA": 61.154116670928246,
+   "IDF1": 79.619542374876,
+   "MOTA": 71.59081356445131,
+   "IDSW": 281,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_gt_median",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "Cimg": {
+   "HOTA": 65.11596890763757,
+   "AssA": 69.55994673498994,
+   "DetA": 61.14423402448741,
+   "IDF1": 80.62347136889704,
+   "MOTA": 71.49582205484289,
+   "IDSW": 284,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "B": {
+   "HOTA": 66.66917647242803,
+   "AssA": 72.80566313912385,
+   "DetA": 61.21313912860047,
+   "IDF1": 84.23502524849391,
+   "MOTA": 71.6555422922376,
+   "IDSW": 332,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "Ball": {
+   "HOTA": 67.25108876710577,
+   "AssA": 73.68358918720018,
+   "DetA": 61.5279021874629,
+   "IDF1": 85.45347989054588,
+   "MOTA": 72.27088552262143,
+   "IDSW": 275,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "pos": "gt_all",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "B_on_C": {
+   "HOTA": 66.61005777366223,
+   "AssA": 72.69069061128242,
+   "DetA": 61.20214915091194,
+   "IDF1": 84.08922870105864,
+   "MOTA": 71.60762622101919,
+   "IDSW": 325,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_lost",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "Ball_on_C": {
+   "HOTA": 67.3042591434349,
+   "AssA": 73.814115420647,
+   "DetA": 61.5155659725788,
+   "IDF1": 85.6182807032337,
+   "MOTA": 72.23305704534373,
+   "IDSW": 275,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "oracle_image",
+    "pos": "gt_all",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "n_settings": 36
+  },
+  "cam_test": {
+   "HOTA": 64.79238232807755,
+   "AssA": 68.86967496837741,
+   "DetA": 61.150202873790015,
+   "IDF1": 80.07632240331515,
+   "MOTA": 71.50002521898486,
+   "IDSW": 289,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "cam": "image",
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "n_settings": 36
+  },
+  "A_ids": {
+   "HOTA": 68.55176813141219,
+   "AssA": 76.30294810996956,
+   "DetA": 61.727713109175006,
+   "IDF1": 86.13940365932507,
+   "MOTA": 72.33813614889289,
+   "IDSW": 84,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt_ids",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "n_settings": 36
+  },
+  "A": {
+   "HOTA": 69.87433940818865,
+   "AssA": 77.05826914467478,
+   "DetA": 63.51018297919624,
+   "IDF1": 87.95795944673046,
+   "MOTA": 75.54094722507104,
+   "IDSW": 28,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "assoc": "gt",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "n_settings": 36
+  }
+ }
+}

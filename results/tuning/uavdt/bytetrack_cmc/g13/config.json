@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/uavdt/bytetrack_cmc",
+ "run_id": "g13",
+ "method": "bytetrack_cmc",
+ "dataset": "uavdt",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.5,
+  "match": 0.8,
+  "buffer": 30
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.8,
+  "buffer": 30
+ }
+}

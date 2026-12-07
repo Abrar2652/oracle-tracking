@@ -1,0 +1,25 @@
+dataset,contrast,point,ci_lo,ci_hi,leave_one_out_min,leave_one_out_max,n_sequences
+visdrone,A_ids_gate - base,4.12,3.19,5.02,3.95,4.37,17
+visdrone,B - base,5.38,4.14,6.68,5.06,5.62,17
+visdrone,A_ids_gate - B,-1.27,-2.16,-0.32,-1.57,-1.02,17
+visdrone,A_ids - A_ids_gate,4.82,2.95,6.94,4.38,5.42,17
+visdrone,B_nodedup - base_nodedup,1.58,1.0,2.26,1.43,1.77,17
+visdrone,base - base_nodedup,-0.28,-0.51,-0.01,-0.36,-0.19,17
+mot17,A_ids_gate - base,4.38,3.39,6.99,4.04,5.89,7
+mot17,B - base,2.01,0.74,4.9,1.54,3.91,7
+mot17,A_ids_gate - B,2.38,0.89,3.49,1.98,2.61,7
+mot17,A_ids - A_ids_gate,1.7,1.14,3.28,1.43,2.4,7
+mot17,B_nodedup - base_nodedup,-0.09,-1.61,3.89,-0.7,2.16,7
+mot17,base - base_nodedup,0.09,-0.01,0.52,0.0,0.2,7
+mot20,A_ids_gate - base,8.74,5.21,17.42,7.28,10.54,4
+mot20,B - base,2.56,1.76,3.4,2.19,2.99,4
+mot20,A_ids_gate - B,6.17,3.45,14.02,4.84,7.55,4
+mot20,A_ids - A_ids_gate,0.66,0.37,0.93,0.55,0.8,4
+mot20,B_nodedup - base_nodedup,1.16,0.68,2.1,1.03,1.43,4
+mot20,base - base_nodedup,-0.25,-0.47,-0.1,-0.41,-0.18,4
+uavdt,A_ids_gate - base,3.13,1.94,4.69,2.79,3.64,20
+uavdt,B - base,1.35,0.81,1.97,1.21,1.52,20
+uavdt,A_ids_gate - B,1.78,0.5,3.33,1.36,2.31,20
+uavdt,A_ids - A_ids_gate,1.17,0.6,1.81,1.0,1.28,20
+uavdt,B_nodedup - base_nodedup,-0.2,-0.55,0.35,-0.33,-0.12,20
+uavdt,base - base_nodedup,0.15,0.01,0.28,0.1,0.18,20

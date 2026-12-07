@@ -1,0 +1,25 @@
+{
+ "method": "deepocsort_nocmc",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g23",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 60
+  },
+  "HOTA": 60.89408207465801,
+  "MOTA": 60.22898942514113,
+  "IDF1": 72.18010567424764,
+  "AssA": 71.61622023752959,
+  "DetA": 52.862059788072976,
+  "IDSW": 91
+ }
+}

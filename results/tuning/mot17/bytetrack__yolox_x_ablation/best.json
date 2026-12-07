@@ -1,0 +1,25 @@
+{
+ "method": "bytetrack",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g25",
+  "params": {
+   "det": 0.6,
+   "match": 0.9,
+   "buffer": 30
+  },
+  "HOTA": 80.03503109468075,
+  "MOTA": 89.79883915083087,
+  "IDF1": 92.6007326007326,
+  "AssA": 83.13492916798634,
+  "DetA": 77.76457915434814,
+  "IDSW": 37
+ }
+}

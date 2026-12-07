@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/ocsort__yolox_x_ablation",
+ "run_id": "g14",
+ "method": "ocsort",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolox_x_ablation",
+ "params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 60
+ }
+}

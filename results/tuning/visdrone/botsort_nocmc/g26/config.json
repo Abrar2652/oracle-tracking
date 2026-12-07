@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/visdrone/botsort_nocmc",
+ "run_id": "g26",
+ "method": "botsort_nocmc",
+ "dataset": "visdrone",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 60
+ }
+}

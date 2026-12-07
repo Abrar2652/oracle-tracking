@@ -1,0 +1,19 @@
+{
+ "exp": "main/mot20",
+ "run_id": "botsort_nocmc",
+ "method": "botsort_nocmc",
+ "dataset": "mot20",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.5,
+  "match": 0.7,
+  "buffer": 30
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.7,
+  "buffer": 30
+ }
+}

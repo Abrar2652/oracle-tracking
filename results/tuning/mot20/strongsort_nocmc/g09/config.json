@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot20/strongsort_nocmc",
+ "run_id": "g09",
+ "method": "strongsort_nocmc",
+ "dataset": "mot20",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 10
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 10
+ }
+}

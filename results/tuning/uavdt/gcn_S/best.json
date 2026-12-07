@@ -1,0 +1,25 @@
+{
+ "method": "gcn",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.4,
+  "det_thresh": 0.4,
+  "mu": 0.5
+ },
+ "val": {
+  "run_id": "g16",
+  "params": {
+   "birth_thresh": 0.4,
+   "det_thresh": 0.4,
+   "mu": 0.5
+  },
+  "HOTA": 54.772169129997394,
+  "MOTA": 65.59373896669413,
+  "IDF1": 61.76971376036345,
+  "AssA": 51.64246806713535,
+  "DetA": 58.45824277082665,
+  "IDSW": 1470
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/dancetrack/bytetrack__yolox_x_dance",
+ "run_id": "g04",
+ "method": "bytetrack",
+ "dataset": "dancetrack",
+ "split": "val_tune",
+ "tag": "yolox_x_dance",
+ "params": {
+  "det": 0.4,
+  "match": 0.8,
+  "buffer": 30
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.8,
+  "buffer": 30
+ }
+}

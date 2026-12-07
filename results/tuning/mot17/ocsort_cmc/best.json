@@ -1,0 +1,25 @@
+{
+ "method": "ocsort_cmc",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g11",
+  "params": {
+   "det": 0.4,
+   "match": 0.2,
+   "buffer": 60
+  },
+  "HOTA": 61.21116133987732,
+  "MOTA": 59.85529140494553,
+  "IDF1": 73.40331686661962,
+  "AssA": 70.74007895991302,
+  "DetA": 54.230702571095044,
+  "IDSW": 153
+ }
+}

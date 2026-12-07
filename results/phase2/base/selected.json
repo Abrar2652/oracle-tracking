@@ -1,0 +1,182 @@
+{
+ "visdrone": {
+  "cfg": {
+   "motion": "kalman",
+   "second_pass": true,
+   "app": "none",
+   "confirm": true,
+   "dedup": true,
+   "score_fuse": false,
+   "solver": "limit",
+   "det_high": 0.5,
+   "match": 0.9,
+   "buffer": 10
+  },
+  "grid": {
+   "det_high": 0.5,
+   "match": 0.9,
+   "buffer": 10
+  },
+  "tuning": {
+   "HOTA": 40.875343463015525,
+   "AssA": 59.78640513755025,
+   "DetA": 28.2619197868273,
+   "IDF1": 46.35480629675114,
+   "MOTA": 27.08170989647111,
+   "IDSW": 178,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "n_settings": 27
+  }
+ },
+ "mot17": {
+  "cfg": {
+   "motion": "kalman",
+   "second_pass": true,
+   "app": "none",
+   "confirm": true,
+   "dedup": true,
+   "score_fuse": false,
+   "solver": "limit",
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 30
+  },
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 30
+  },
+  "tuning": {
+   "HOTA": 62.28955859866691,
+   "AssA": 72.62928691982425,
+   "DetA": 54.55046105347014,
+   "IDF1": 73.51936471318929,
+   "MOTA": 62.04977339588137,
+   "IDSW": 68,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "n_settings": 27
+  }
+ },
+ "mot20": {
+  "cfg": {
+   "motion": "kalman",
+   "second_pass": true,
+   "app": "none",
+   "confirm": true,
+   "dedup": true,
+   "score_fuse": false,
+   "solver": "limit",
+   "det_high": 0.6,
+   "match": 0.8,
+   "buffer": 30
+  },
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.8,
+   "buffer": 30
+  },
+  "tuning": {
+   "HOTA": 71.50677351304483,
+   "AssA": 72.12785170514492,
+   "DetA": 71.0716069564859,
+   "IDF1": 88.39627883122249,
+   "MOTA": 86.95688225538973,
+   "IDSW": 186,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "n_settings": 27
+  }
+ },
+ "uavdt": {
+  "cfg": {
+   "motion": "kalman",
+   "second_pass": true,
+   "app": "none",
+   "confirm": true,
+   "dedup": true,
+   "score_fuse": false,
+   "solver": "limit",
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  },
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  },
+  "tuning": {
+   "HOTA": 65.1172453457774,
+   "AssA": 69.43989634412385,
+   "DetA": 61.25853377132151,
+   "IDF1": 80.5873401545278,
+   "MOTA": 71.72615544982263,
+   "IDSW": 280,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "cfg": {
+    "motion": "kalman",
+    "second_pass": true,
+    "app": "none",
+    "confirm": true,
+    "dedup": true,
+    "score_fuse": false,
+    "solver": "limit",
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "n_settings": 27
+  }
+ }
+}

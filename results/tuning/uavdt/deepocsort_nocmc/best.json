@@ -1,0 +1,25 @@
+{
+ "method": "deepocsort_nocmc",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g26",
+  "params": {
+   "det": 0.5,
+   "match": 0.4,
+   "buffer": 60
+  },
+  "HOTA": 62.430045169227775,
+  "MOTA": 70.32734242337632,
+  "IDF1": 76.99849575588267,
+  "AssA": 65.55626536920184,
+  "DetA": 59.656554556245034,
+  "IDSW": 352
+ }
+}

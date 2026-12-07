@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{GCN-Track per seed on MOT17 val-half.}
+\label{tab:seeds_mot17}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Seed & HOTA & AssA & MOTA & IDF1 & IDSW \\
+\midrule
+GCN-Track (P), buffer chosen on val & 0 & 42.4 & 39.7 & 44.3 & 46.5 & 1713 \\
+GCN-Track (P), buffer chosen on val & 1 & 42.4 & 39.7 & 43.4 & 46.0 & 2191 \\
+GCN-Track (P), buffer chosen on val & 2 & 42.2 & 39.5 & 43.5 & 46.1 & 2134 \\
+GCN-Track (P, paper-faithful) & 0 & 42.2 & 39.3 & 44.1 & 46.0 & 1777 \\
+GCN-Track (P, paper-faithful) & 1 & 41.4 & 37.8 & 43.0 & 44.3 & 2404 \\
+GCN-Track (P, paper-faithful) & 2 & 41.2 & 37.5 & 43.3 & 44.3 & 2230 \\
+GCN-Track (S), buffer chosen on val & 0 & 44.0 & 42.8 & 45.5 & 49.5 & 1054 \\
+GCN-Track (S), buffer chosen on val & 1 & 44.1 & 43.0 & 45.3 & 49.5 & 1165 \\
+GCN-Track (S), buffer chosen on val & 2 & 44.9 & 44.4 & 45.7 & 50.9 & 952 \\
+GCN-Track (S, identity-supervised) & 0 & 43.4 & 41.5 & 45.3 & 48.1 & 1134 \\
+GCN-Track (S, identity-supervised) & 1 & 43.3 & 41.4 & 45.3 & 48.1 & 1168 \\
+GCN-Track (S, identity-supervised) & 2 & 43.6 & 42.1 & 45.5 & 48.8 & 1034 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

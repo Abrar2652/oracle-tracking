@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{GCN-Track per seed on VisDrone2019-MOT test-dev.}
+\label{tab:seeds_visdrone}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Seed & HOTA & AssA & MOTA & IDF1 & IDSW \\
+\midrule
+GCN-Track (P), buffer chosen on val & 0 & 37.9 & 47.9 & 31.2 & 44.3 & 1930 \\
+GCN-Track (P), buffer chosen on val & 1 & 37.8 & 47.5 & 31.2 & 44.1 & 1979 \\
+GCN-Track (P), buffer chosen on val & 2 & 37.9 & 47.7 & 31.2 & 44.2 & 2000 \\
+GCN-Track (P, paper-faithful) & 0 & 37.9 & 47.9 & 31.2 & 44.3 & 1930 \\
+GCN-Track (P, paper-faithful) & 1 & 37.8 & 47.5 & 31.2 & 44.1 & 1979 \\
+GCN-Track (P, paper-faithful) & 2 & 37.9 & 47.7 & 31.2 & 44.2 & 2000 \\
+GCN-Track (S), buffer chosen on val & 0 & 36.7 & 44.7 & 31.1 & 42.4 & 2631 \\
+GCN-Track (S), buffer chosen on val & 1 & 36.5 & 44.3 & 30.9 & 42.1 & 2817 \\
+GCN-Track (S), buffer chosen on val & 2 & 36.4 & 44.1 & 30.7 & 41.6 & 2971 \\
+GCN-Track (S, identity-supervised) & 0 & 36.3 & 44.3 & 30.8 & 41.5 & 2525 \\
+GCN-Track (S, identity-supervised) & 1 & 36.2 & 44.1 & 30.7 & 41.4 & 2689 \\
+GCN-Track (S, identity-supervised) & 2 & 35.8 & 43.3 & 30.5 & 40.7 & 2838 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

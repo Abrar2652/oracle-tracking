@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Identity retrieval across frames on the validation split: share of detections whose most similar same-class detection in the earlier frame is the same object.}
+\label{tab:embedding_quality}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Dataset & Embedding & Top-1, next frame (%) & Top-1, 10 frames later (%) & Chance (%) & Queries \\
+\midrule
+visdrone & raw detector feature & 93.8 & 72.3 & 8.4 & 6757 \\
+visdrone & trained projection f (S) & 86.9 & 55.7 & 8.4 & 6757 \\
+visdrone & GCN embedding (P) & 8.2 & 8.4 & 8.4 & 6757 \\
+visdrone & GCN embedding (S) & 36.3 & 22.7 & 8.4 & 6757 \\
+visdrone & GCN embedding (S, trained on within-frame graphs) & 56.1 & 43.0 & 8.4 & 6757 \\
+mot17 & raw detector feature & 95.1 & 81.7 & 3.9 & 1914 \\
+mot17 & trained projection f (S) & 95.7 & 81.0 & 3.9 & 1914 \\
+mot17 & GCN embedding (P) & 20.7 & 12.9 & 3.9 & 1914 \\
+mot17 & GCN embedding (S) & 42.3 & 28.7 & 3.9 & 1914 \\
+mot17 & GCN embedding (S, trained on within-frame graphs) & 47.7 & 36.2 & 3.9 & 1914 \\
+mot20 & raw detector feature & 99.4 & 78.9 & 0.8 & 19820 \\
+mot20 & trained projection f (S) & 96.7 & 42.3 & 0.8 & 19820 \\
+mot20 & GCN embedding (P) & 1.3 & 1.1 & 0.8 & 19820 \\
+mot20 & GCN embedding (S) & 45.6 & 12.8 & 0.8 & 19820 \\
+uavdt & raw detector feature & 98.7 & 65.9 & 3.0 & 20763 \\
+uavdt & trained projection f (S) & 93.4 & 50.9 & 3.0 & 20763 \\
+uavdt & GCN embedding (P) & 3.1 & 3.0 & 3.0 & 20763 \\
+uavdt & GCN embedding (S) & 31.5 & 16.7 & 3.0 & 20763 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,18 @@
+{
+ "dataset": "uavdt",
+ "split": "val",
+ "tag": "yolo11s",
+ "row": "Cgt_10",
+ "cfg": {
+  "det_thresh": 0.5,
+  "birth_thresh": 0.5,
+  "mu": 0.75,
+  "cos_gate": 0.35,
+  "iou_gate": 0.25,
+  "buffer": 10,
+  "class_aware": true,
+  "assoc": "base",
+  "pos": "cv",
+  "cam": "gt_median"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/bytetrack_cmc",
+ "run_id": "g20",
+ "method": "bytetrack_cmc",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 60
+ }
+}

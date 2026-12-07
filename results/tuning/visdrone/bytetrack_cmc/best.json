@@ -1,0 +1,25 @@
+{
+ "method": "bytetrack_cmc",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g07",
+  "params": {
+   "det": 0.4,
+   "match": 0.9,
+   "buffer": 30
+  },
+  "HOTA": 42.30918120372119,
+  "MOTA": 26.12991205610598,
+  "IDF1": 49.6943231441048,
+  "AssA": 58.84542679800639,
+  "DetA": 30.893860562456727,
+  "IDSW": 182
+ }
+}

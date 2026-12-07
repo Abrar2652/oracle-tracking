@@ -1,0 +1,19 @@
+{
+ "exp": "main/mot17",
+ "run_id": "ocsort__yolox_x_ablation",
+ "method": "ocsort",
+ "dataset": "mot17",
+ "split": "val_half",
+ "tag": "yolox_x_ablation",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 10
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 10
+ }
+}

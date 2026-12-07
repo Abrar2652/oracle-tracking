@@ -1,0 +1,25 @@
+{
+ "method": "botsort_nocmc",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g07",
+  "params": {
+   "det": 0.4,
+   "match": 0.9,
+   "buffer": 30
+  },
+  "HOTA": 40.09373563257801,
+  "MOTA": 25.40910608927975,
+  "IDF1": 46.464930141121954,
+  "AssA": 55.575980434370074,
+  "DetA": 29.35247162375742,
+  "IDSW": 378
+ }
+}

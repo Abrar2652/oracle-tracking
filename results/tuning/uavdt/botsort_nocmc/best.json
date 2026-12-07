@@ -1,0 +1,25 @@
+{
+ "method": "botsort_nocmc",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g23",
+  "params": {
+   "det": 0.6,
+   "match": 0.8,
+   "buffer": 60
+  },
+  "HOTA": 64.37028636229583,
+  "MOTA": 72.32972982060896,
+  "IDF1": 79.2597623089983,
+  "AssA": 67.4946112161698,
+  "DetA": 61.59653649752248,
+  "IDSW": 316
+ }
+}

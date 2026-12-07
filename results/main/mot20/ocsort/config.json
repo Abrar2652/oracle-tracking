@@ -1,0 +1,19 @@
+{
+ "dataset": "mot20",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "keep_raw": true,
+ "exp": "main/mot20",
+ "run_id": "ocsort",
+ "method": "ocsort",
+ "params": {
+  "det": 0.3,
+  "match": 0.4,
+  "buffer": 30
+ },
+ "resolved_params": {
+  "det": 0.3,
+  "match": 0.4,
+  "buffer": 30
+ }
+}

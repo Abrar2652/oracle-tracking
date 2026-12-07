@@ -1,0 +1,25 @@
+{
+ "method": "strongsort_nocmc",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g09",
+  "params": {
+   "det": 0.4,
+   "match": 0.2,
+   "buffer": 10
+  },
+  "HOTA": 60.8679045804998,
+  "MOTA": 58.33664625904429,
+  "IDF1": 72.89970552572319,
+  "AssA": 70.54960777125119,
+  "DetA": 53.826652345288785,
+  "IDSW": 152
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "exp": "gen_yolox_x_ablation_tuned",
+ "name": "B__g27",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolox_x_ablation",
+ "keep_raw": false,
+ "extras": [],
+ "config": "B",
+ "grid": {
+  "det_high": 0.6,
+  "match": 0.7,
+  "buffer": 1000000000
+ },
+ "cfg": {
+  "det_high": 0.6,
+  "det_low": 0.1,
+  "birth_delta": 0.0,
+  "match": 0.7,
+  "match2": 0.5,
+  "buffer": 1000000000,
+  "motion": "kalman",
+  "second_pass": true,
+  "app": "none",
+  "fuse": "sum",
+  "mu": 0.25,
+  "app_thresh": 0.25,
+  "prox_thresh": 0.5,
+  "ema": 0.9,
+  "cam": "none",
+  "class_aware": true,
+  "confirm": true,
+  "match3": 0.7,
+  "dedup": true,
+  "dedup_iou": 0.85,
+  "score_fuse": false,
+  "assoc": "base",
+  "pos": "gt_lost",
+  "solver": "limit",
+  "virt_scale": 0.1
+ }
+}

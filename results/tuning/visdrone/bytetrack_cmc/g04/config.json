@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/visdrone/bytetrack_cmc",
+ "run_id": "g04",
+ "method": "bytetrack_cmc",
+ "dataset": "visdrone",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.8,
+  "buffer": 30
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.8,
+  "buffer": 30
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "method": "deepocsort_nocmc",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.3,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g01",
+  "params": {
+   "det": 0.3,
+   "match": 0.2,
+   "buffer": 30
+  },
+  "HOTA": 38.08591364231539,
+  "MOTA": 25.442502504731156,
+  "IDF1": 42.09314158699552,
+  "AssA": 50.87014599367473,
+  "DetA": 29.143348150808674,
+  "IDSW": 627
+ }
+}

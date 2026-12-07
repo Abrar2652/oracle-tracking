@@ -1,0 +1,102 @@
+{
+ "visdrone": {
+  "grid": {
+   "det_high": 0.5,
+   "match": 0.9,
+   "buffer": 10
+  },
+  "rows": {
+   "base": [
+    40.88,
+    178
+   ],
+   "B": [
+    41.88,
+    140
+   ],
+   "base_nodedup": [
+    40.86,
+    176
+   ],
+   "B_nodedup": [
+    41.88,
+    171
+   ]
+  }
+ },
+ "mot17": {
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 30
+  },
+  "rows": {
+   "base": [
+    62.29,
+    68
+   ],
+   "B": [
+    62.75,
+    64
+   ],
+   "base_nodedup": [
+    62.29,
+    69
+   ],
+   "B_nodedup": [
+    62.53,
+    105
+   ]
+  }
+ },
+ "mot20": {
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.8,
+   "buffer": 30
+  },
+  "rows": {
+   "base": [
+    71.51,
+    186
+   ],
+   "B": [
+    72.35,
+    194
+   ],
+   "base_nodedup": [
+    71.47,
+    186
+   ],
+   "B_nodedup": [
+    72.08,
+    334
+   ]
+  }
+ },
+ "uavdt": {
+  "grid": {
+   "det_high": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  },
+  "rows": {
+   "base": [
+    65.12,
+    280
+   ],
+   "B": [
+    66.2,
+    334
+   ],
+   "base_nodedup": [
+    64.86,
+    300
+   ],
+   "B_nodedup": [
+    63.8,
+    1026
+   ]
+  }
+ }
+}

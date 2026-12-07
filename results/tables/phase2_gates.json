@@ -1,0 +1,86 @@
+{
+ "gate1_first_study_tracker": {
+  "rule": "B - base >= 3 HOTA on >= 2 benchmarks; B - C >= 1 HOTA on >= 1 benchmark",
+  "B_minus_base": {
+   "visdrone": 0.57,
+   "mot17": 0.83,
+   "mot20": 1.55,
+   "uavdt": 3.13
+  },
+  "B_minus_C_image": {
+   "visdrone": 0.93,
+   "mot17": 1.33,
+   "mot20": 2.55,
+   "uavdt": 3.03
+  },
+  "A_minus_base": {
+   "visdrone": 6.28,
+   "mot17": 3.87,
+   "mot20": 7.13,
+   "uavdt": 11.37
+  },
+  "part1_met": false,
+  "part2_met": true
+ },
+ "gate1_Base": {
+  "rule": "B - base >= 3 HOTA on >= 2 benchmarks; B - C >= 1 HOTA on >= 1 benchmark",
+  "B_minus_base": {
+   "visdrone": 1.72,
+   "mot17": 0.46,
+   "mot20": 0.94,
+   "uavdt": 1.43
+  },
+  "B_minus_C_image": {
+   "visdrone": -0.26,
+   "mot17": -0.07,
+   "mot20": 1.19,
+   "uavdt": 2.32
+  },
+  "A_minus_base": {
+   "visdrone": 7.81,
+   "mot17": 3.72,
+   "mot20": 4.09,
+   "uavdt": 4.59
+  },
+  "part1_met": false,
+  "part2_met": true
+ },
+ "gate2": {
+  "rule": "Base within 0.5 HOTA of best of ByteTrack/OC-SORT on every tuning split, within 1.5 of BoT-SORT with CMC off",
+  "values": {
+   "visdrone": {
+    "Base": 40.88,
+    "bytetrack": 39.65,
+    "ocsort": 37.83,
+    "botsort_cmc_off": 40.09,
+    "vs_best_of_bytetrack_ocsort": 1.22,
+    "vs_botsort_cmc_off": 0.78
+   },
+   "mot17": {
+    "Base": 62.29,
+    "bytetrack": 61.69,
+    "ocsort": 60.46,
+    "botsort_cmc_off": 62.63,
+    "vs_best_of_bytetrack_ocsort": 0.6,
+    "vs_botsort_cmc_off": -0.34
+   },
+   "mot20": {
+    "Base": 71.51,
+    "bytetrack": 70.7,
+    "ocsort": 70.2,
+    "botsort_cmc_off": 68.83,
+    "vs_best_of_bytetrack_ocsort": 0.8,
+    "vs_botsort_cmc_off": 2.67
+   },
+   "uavdt": {
+    "Base": 65.12,
+    "bytetrack": 64.84,
+    "ocsort": 62.6,
+    "botsort_cmc_off": 64.37,
+    "vs_best_of_bytetrack_ocsort": 0.28,
+    "vs_botsort_cmc_off": 0.75
+   }
+  },
+  "met": true
+ }
+}

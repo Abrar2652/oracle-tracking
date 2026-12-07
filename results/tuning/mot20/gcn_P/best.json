@@ -1,0 +1,25 @@
+{
+ "method": "gcn",
+ "dataset": "mot20",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.5,
+  "mu": 0.75
+ },
+ "val": {
+  "run_id": "g26",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.5,
+   "mu": 0.75
+  },
+  "HOTA": 66.67427795777549,
+  "MOTA": 85.37129168969965,
+  "IDF1": 78.76409536631243,
+  "AssA": 63.161685519147895,
+  "DetA": 70.65847301660932,
+  "IDSW": 846
+ }
+}

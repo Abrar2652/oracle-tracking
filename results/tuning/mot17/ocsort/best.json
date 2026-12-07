@@ -1,0 +1,25 @@
+{
+ "method": "ocsort",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g23",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 60
+  },
+  "HOTA": 60.45900821484288,
+  "MOTA": 60.0302138824839,
+  "IDF1": 71.50278122557808,
+  "AssA": 70.72786353322681,
+  "DetA": 52.77042657356324,
+  "IDSW": 100
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "method": "deepocsort",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.3,
+  "match": 0.2,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g02",
+  "params": {
+   "det": 0.3,
+   "match": 0.2,
+   "buffer": 60
+  },
+  "HOTA": 39.95009580598064,
+  "MOTA": 26.125737504174552,
+  "IDF1": 45.22572062084257,
+  "AssA": 54.86065936030226,
+  "DetA": 29.63207029579867,
+  "IDSW": 495
+ }
+}

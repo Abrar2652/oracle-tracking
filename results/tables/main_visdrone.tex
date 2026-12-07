@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Tracking results on VisDrone2019-MOT test-dev, all methods on the same YOLO11s detections. Pooled over (sequence, class) pairs. FPS is association only.}
+\label{tab:main_visdrone}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+Method & Seeds & HOTA & DetA & AssA & MOTA & IDF1 & IDSW & FP & FN & MT & ML & FPS \\
+\midrule
+GCN-Track (P, paper-faithful) & 3 & 37.9 $\pm$ 0.1 & 30.5 $\pm$ 0.0 & 47.7 $\pm$ 0.2 & 31.2 $\pm$ 0.0 & 44.2 $\pm$ 0.1 & 1970 $\pm$ 36 & 21194 $\pm$ 38 & 134731 $\pm$ 7 & 414 $\pm$ 1 & 723 $\pm$ 0 & 264 \\
+GCN-Track (S, identity-supervised) & 3 & 36.1 $\pm$ 0.2 & 30.1 $\pm$ 0.0 & 43.9 $\pm$ 0.6 & 30.7 $\pm$ 0.1 & 41.2 $\pm$ 0.4 & 2684 $\pm$ 157 & 20208 $\pm$ 74 & 136299 $\pm$ 97 & 400 $\pm$ 1 & 734 $\pm$ 2 & 289 \\
+GCN-Track (P), buffer chosen on val & 3 & 37.9 $\pm$ 0.1 & 30.5 $\pm$ 0.0 & 47.7 $\pm$ 0.2 & 31.2 $\pm$ 0.0 & 44.2 $\pm$ 0.1 & 1970 $\pm$ 36 & 21194 $\pm$ 38 & 134731 $\pm$ 7 & 414 $\pm$ 1 & 723 $\pm$ 0 & 269 \\
+GCN-Track (S), buffer chosen on val & 3 & 36.5 $\pm$ 0.2 & 30.6 $\pm$ 0.1 & 44.4 $\pm$ 0.3 & 30.9 $\pm$ 0.2 & 42.0 $\pm$ 0.4 & 2806 $\pm$ 170 & 21620 $\pm$ 156 & 134184 $\pm$ 225 & 410 $\pm$ 3 & 717 $\pm$ 3 & 259 \\
+Internal: trained projection f, no GCN & 3 & 34.5 $\pm$ 0.6 & 29.4 $\pm$ 0.1 & 41.2 $\pm$ 1.5 & 29.2 $\pm$ 0.2 & 37.9 $\pm$ 1.2 & 4309 $\pm$ 574 & 18916 $\pm$ 201 & 139228 $\pm$ 344 & 379 $\pm$ 4 & 757 $\pm$ 6 & 1159 \\
+Internal: raw detector feature, no GCN & 1 & 38.0 & 30.4 & 48.2 & 31.3 & 44.4 & 1887 & 21185 & 134751 & 415 & 723 & 1514 \\
+SORT & 1 & 36.7 & 30.6 & 44.8 & 32.1 & 43.0 & 2152 & 20040 & 133607 & 393 & 709 & 127 \\
+ByteTrack & 1 & 36.7 & 27.7 & 49.1 & 30.3 & 44.3 & 776 & 14586 & 144748 & 305 & 841 & 177 \\
+OC-SORT & 1 & 37.3 & 31.0 & 45.7 & 32.3 & 43.6 & 2201 & 20073 & 133155 & 403 & 704 & 80 \\
+BoT-SORT & 1 & 42.4 & 32.7 & 55.7 & 34.3 & 52.0 & 851 & 23530 & 126374 & 489 & 680 & 83 \\
+StrongSORT & 1 & 40.7 & 32.8 & 51.3 & 33.0 & 49.1 & 2249 & 27244 & 124417 & 481 & 649 & 53 \\
+Deep OC-SORT & 1 & 40.2 & 31.5 & 52.1 & 33.2 & 48.7 & 1531 & 20486 & 131406 & 442 & 693 & 20 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

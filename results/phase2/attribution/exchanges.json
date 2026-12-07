@@ -1,0 +1,114 @@
+{
+ "visdrone": {
+  "all": {
+   "exchange": 8,
+   "other_object": 25,
+   "unmatched": 29,
+   "free": 153
+  },
+  "by_change": {
+   "contiguous": {
+    "exchange": 1,
+    "other_object": 1,
+    "unmatched": 12,
+    "free": 22
+   },
+   "ret": {
+    "exchange": 7,
+    "other_object": 6,
+    "unmatched": 10,
+    "free": 9
+   },
+   "gap": {
+    "exchange": 0,
+    "other_object": 18,
+    "unmatched": 7,
+    "free": 122
+   }
+  }
+ },
+ "mot17": {
+  "all": {
+   "exchange": 23,
+   "other_object": 28,
+   "unmatched": 36,
+   "free": 36
+  },
+  "by_change": {
+   "contiguous": {
+    "exchange": 7,
+    "other_object": 4,
+    "unmatched": 14,
+    "free": 11
+   },
+   "ret": {
+    "exchange": 14,
+    "other_object": 9,
+    "unmatched": 19,
+    "free": 9
+   },
+   "gap": {
+    "exchange": 2,
+    "other_object": 15,
+    "unmatched": 3,
+    "free": 16
+   }
+  }
+ },
+ "mot20": {
+  "all": {
+   "exchange": 61,
+   "other_object": 131,
+   "unmatched": 109,
+   "free": 154
+  },
+  "by_change": {
+   "contiguous": {
+    "exchange": 24,
+    "other_object": 12,
+    "unmatched": 33,
+    "free": 32
+   },
+   "ret": {
+    "exchange": 33,
+    "other_object": 54,
+    "unmatched": 61,
+    "free": 42
+   },
+   "gap": {
+    "exchange": 4,
+    "other_object": 65,
+    "unmatched": 15,
+    "free": 80
+   }
+  }
+ },
+ "uavdt": {
+  "all": {
+   "exchange": 7,
+   "other_object": 32,
+   "unmatched": 204,
+   "free": 190
+  },
+  "by_change": {
+   "contiguous": {
+    "exchange": 2,
+    "other_object": 1,
+    "unmatched": 58,
+    "free": 30
+   },
+   "ret": {
+    "exchange": 4,
+    "other_object": 20,
+    "unmatched": 130,
+    "free": 102
+   },
+   "gap": {
+    "exchange": 1,
+    "other_object": 11,
+    "unmatched": 16,
+    "free": 58
+   }
+  }
+ }
+}

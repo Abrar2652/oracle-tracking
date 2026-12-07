@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/ocsort",
+ "run_id": "g17",
+ "method": "ocsort",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.4,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.4,
+  "buffer": 60
+ }
+}

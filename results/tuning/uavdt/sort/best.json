@@ -1,0 +1,25 @@
+{
+ "method": "sort",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g20",
+  "params": {
+   "det": 0.5,
+   "match": 0.2,
+   "buffer": 30
+  },
+  "HOTA": 62.42123092907376,
+  "MOTA": 70.32818305620471,
+  "IDF1": 76.53593046092453,
+  "AssA": 65.38566598088433,
+  "DetA": 59.82176958477654,
+  "IDSW": 330
+ }
+}

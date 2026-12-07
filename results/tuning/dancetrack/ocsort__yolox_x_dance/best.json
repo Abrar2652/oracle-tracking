@@ -1,0 +1,25 @@
+{
+ "method": "ocsort",
+ "dataset": "dancetrack",
+ "tuned_on": "val_tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g19",
+  "params": {
+   "det": 0.5,
+   "match": 0.2,
+   "buffer": 30
+  },
+  "HOTA": 46.438787665757644,
+  "MOTA": 86.15366095880105,
+  "IDF1": 45.853435319271476,
+  "AssA": 28.62022260594776,
+  "DetA": 75.66149576606838,
+  "IDSW": 1473
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "method": "proj",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.5,
+  "mu": 0.75
+ },
+ "val": {
+  "run_id": "g26",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.5,
+   "mu": 0.75
+  },
+  "HOTA": 53.33621939223057,
+  "MOTA": 67.36663360177542,
+  "IDF1": 60.0333048676345,
+  "AssA": 48.51884905231953,
+  "DetA": 59.052322897431644,
+  "IDSW": 1506
+ }
+}

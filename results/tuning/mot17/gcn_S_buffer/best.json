@@ -1,0 +1,27 @@
+{
+ "method": "gcn",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.5,
+  "mu": 0.5,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g01",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.5,
+   "mu": 0.5,
+   "buffer": 10
+  },
+  "HOTA": 59.397610384020396,
+  "MOTA": 58.948874930428566,
+  "IDF1": 68.78640564095826,
+  "AssA": 67.00850513445332,
+  "DetA": 54.05336603405297,
+  "IDSW": 222
+ }
+}

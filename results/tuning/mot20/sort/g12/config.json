@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot20/sort",
+ "run_id": "g12",
+ "method": "sort",
+ "dataset": "mot20",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 1
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 1
+ }
+}

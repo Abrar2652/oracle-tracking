@@ -1,0 +1,32 @@
+{
+ "config": {
+  "exp": "main/uavdt",
+  "run_id": "ocsort_cmc",
+  "method": "ocsort_cmc",
+  "dataset": "uavdt",
+  "split": "test",
+  "tag": "yolo11s",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 30
+  },
+  "keep_raw": true,
+  "resolved_params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 30
+  }
+ },
+ "seed": null,
+ "git_commit": "ef480d21ee04be45e61dab3b97f6f009a956493e-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-12-06 11:17:12"
+}

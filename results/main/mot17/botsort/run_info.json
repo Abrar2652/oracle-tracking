@@ -1,0 +1,32 @@
+{
+ "config": {
+  "dataset": "mot17",
+  "split": "val_half",
+  "tag": "yolo11s",
+  "keep_raw": true,
+  "exp": "main/mot17",
+  "run_id": "botsort",
+  "method": "botsort",
+  "params": {
+   "det": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  },
+  "resolved_params": {
+   "det": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  }
+ },
+ "seed": null,
+ "git_commit": "24015cbe8d064e66dca8b334b6297ff40ba7f4e7-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "cpu",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 05:20:49"
+}

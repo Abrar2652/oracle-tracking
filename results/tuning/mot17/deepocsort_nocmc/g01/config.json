@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/deepocsort_nocmc",
+ "run_id": "g01",
+ "method": "deepocsort_nocmc",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.3,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.3,
+  "match": 0.2,
+  "buffer": 30
+ }
+}

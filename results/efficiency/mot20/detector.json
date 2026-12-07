@@ -1,0 +1,24 @@
+{
+ "frames": 1339,
+ "detector_ms": 11.593415103360657,
+ "image_read_ms": 11.328330843811479,
+ "detector_fps": 86.25586085588564,
+ "batch_size": 1,
+ "warmup_frames": 30,
+ "detector_params": 9428179,
+ "detector_gflops_640": 21.6664576,
+ "gcn_params": 92096,
+ "gcn_params_projection": 33024,
+ "gcn_params_gcn": 59072,
+ "gcn_macs_per_frame": 9376000,
+ "gcn_macs_nodes": 100,
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "split": "val_half"
+}

@@ -1,0 +1,19 @@
+{
+ "exp": "main/uavdt",
+ "run_id": "bytetrack_cmc",
+ "method": "bytetrack_cmc",
+ "dataset": "uavdt",
+ "split": "test",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "exp": "main/dancetrack",
+ "run_id": "bytetrack__yolox_x_dance",
+ "method": "bytetrack",
+ "dataset": "dancetrack",
+ "split": "val_report",
+ "tag": "yolox_x_dance",
+ "params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 10
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 10
+ }
+}

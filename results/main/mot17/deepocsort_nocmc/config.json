@@ -1,0 +1,19 @@
+{
+ "exp": "main/mot17",
+ "run_id": "deepocsort_nocmc",
+ "method": "deepocsort_nocmc",
+ "dataset": "mot17",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 60
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 60
+ }
+}

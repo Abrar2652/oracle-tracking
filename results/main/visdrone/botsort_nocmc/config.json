@@ -1,0 +1,19 @@
+{
+ "exp": "main/visdrone",
+ "run_id": "botsort_nocmc",
+ "method": "botsort_nocmc",
+ "dataset": "visdrone",
+ "split": "test-dev",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.9,
+  "buffer": 30
+ }
+}

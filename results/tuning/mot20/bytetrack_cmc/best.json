@@ -1,0 +1,25 @@
+{
+ "method": "bytetrack_cmc",
+ "dataset": "mot20",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g20",
+  "params": {
+   "det": 0.6,
+   "match": 0.7,
+   "buffer": 60
+  },
+  "HOTA": 70.63723807927266,
+  "MOTA": 86.255758245808,
+  "IDF1": 87.77192515402753,
+  "AssA": 71.29594983654455,
+  "DetA": 70.18648858039577,
+  "IDSW": 216
+ }
+}

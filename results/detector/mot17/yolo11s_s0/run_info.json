@@ -1,0 +1,26 @@
+{
+ "config": {
+  "dataset": "mot17",
+  "device": "7",
+  "epochs": 100,
+  "model": "yolo11s.pt",
+  "seed": 0,
+  "imgsz": 640,
+  "batch": 16,
+  "name": null,
+  "data": null,
+  "workers": 8
+ },
+ "seed": 0,
+ "git_commit": "e6ff09d59525d954f242a865b6bf6ad963ea86e8-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 04:29:55",
+ "train_seconds": 1441.1012949943542
+}

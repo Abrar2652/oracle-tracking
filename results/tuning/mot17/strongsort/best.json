@@ -1,0 +1,25 @@
+{
+ "method": "strongsort",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g19",
+  "params": {
+   "det": 0.5,
+   "match": 0.2,
+   "buffer": 30
+  },
+  "HOTA": 60.88069378305704,
+  "MOTA": 59.63266279716943,
+  "IDF1": 73.21380304531941,
+  "AssA": 71.32895265569066,
+  "DetA": 53.104550714052614,
+  "IDSW": 99
+ }
+}

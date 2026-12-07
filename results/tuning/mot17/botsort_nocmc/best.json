@@ -1,0 +1,25 @@
+{
+ "method": "botsort_nocmc",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g19",
+  "params": {
+   "det": 0.6,
+   "match": 0.7,
+   "buffer": 30
+  },
+  "HOTA": 62.62980692539981,
+  "MOTA": 61.85099785322414,
+  "IDF1": 74.45334782018199,
+  "AssA": 74.4649138977209,
+  "DetA": 53.734904987701526,
+  "IDSW": 77
+ }
+}

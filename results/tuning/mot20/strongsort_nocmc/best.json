@@ -1,0 +1,25 @@
+{
+ "method": "strongsort_nocmc",
+ "dataset": "mot20",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g18",
+  "params": {
+   "det": 0.5,
+   "match": 0.2,
+   "buffer": 10
+  },
+  "HOTA": 69.82860458763138,
+  "MOTA": 85.468030219274,
+  "IDF1": 85.86648652560979,
+  "AssA": 69.90892599081035,
+  "DetA": 69.94910924957424,
+  "IDSW": 346
+ }
+}

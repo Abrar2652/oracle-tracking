@@ -1,0 +1,99 @@
+{
+ "config": {
+  "dataset": "mot20",
+  "split": "train_a",
+  "tag": "yolo11s",
+  "variant": "P",
+  "graph_mode": "joint",
+  "K": 8,
+  "epochs": 5,
+  "lr": 0.001,
+  "lam_assoc": 0.15,
+  "lam_temp": 0.05,
+  "tau": 0.1,
+  "depth": 3,
+  "dropout": 0.2,
+  "use_velocity": true,
+  "min_conf": 0.1,
+  "seed": 2,
+  "device": "cuda:0",
+  "tracker": {
+   "k": 8,
+   "r": 80.0,
+   "eps": 4.0,
+   "alpha": 0.01,
+   "beta": 0.1,
+   "gamma": 0.5,
+   "constant_edges": false,
+   "cos_gate": 0.35,
+   "iou_gate": 0.25,
+   "mu": 0.5,
+   "buffer": 3,
+   "det_thresh": 0.25,
+   "birth_thresh": 0.4,
+   "graph_mode": "joint",
+   "embed": "gcn",
+   "class_aware": true,
+   "input_size": 640,
+   "device": "cpu"
+  }
+ },
+ "seed": 2,
+ "git_commit": "882fb55dc8b10d3beb7cb8a4477affd0308d8291-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 10:20:09",
+ "train_log": [
+  {
+   "epoch": 1,
+   "loss": 5588.587979308139,
+   "l_assoc": 30437.3922252355,
+   "l_temp": 20459.57896583375,
+   "steps": 445,
+   "seconds": 116.21763396263123
+  },
+  {
+   "epoch": 2,
+   "loss": 2727.1343346376098,
+   "l_assoc": 10136.247131022978,
+   "l_temp": 24133.94353758686,
+   "steps": 445,
+   "seconds": 202.08464288711548
+  },
+  {
+   "epoch": 3,
+   "loss": 1646.7208575821994,
+   "l_assoc": 5687.9605812233485,
+   "l_temp": 15870.534443447797,
+   "steps": 445,
+   "seconds": 264.1687879562378
+  },
+  {
+   "epoch": 4,
+   "loss": 1020.9911569346203,
+   "l_assoc": 3515.1372604016506,
+   "l_temp": 9874.410748440107,
+   "steps": 445,
+   "seconds": 322.28063559532166
+  },
+  {
+   "epoch": 5,
+   "loss": 577.6074733843881,
+   "l_assoc": 1723.4004776284935,
+   "l_temp": 6381.947764325129,
+   "steps": 445,
+   "seconds": 385.15436339378357
+  }
+ ],
+ "train_seconds": 385.1837441921234,
+ "n_windows": 445,
+ "n_params": 92096,
+ "n_params_gcn": 59072,
+ "n_params_proj": 33024
+}

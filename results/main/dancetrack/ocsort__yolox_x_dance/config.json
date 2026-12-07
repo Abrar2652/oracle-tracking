@@ -1,0 +1,19 @@
+{
+ "exp": "main/dancetrack",
+ "run_id": "ocsort__yolox_x_dance",
+ "method": "ocsort",
+ "dataset": "dancetrack",
+ "split": "val_report",
+ "tag": "yolox_x_dance",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ }
+}

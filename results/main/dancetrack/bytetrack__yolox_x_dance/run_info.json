@@ -1,0 +1,32 @@
+{
+ "config": {
+  "exp": "main/dancetrack",
+  "run_id": "bytetrack__yolox_x_dance",
+  "method": "bytetrack",
+  "dataset": "dancetrack",
+  "split": "val_report",
+  "tag": "yolox_x_dance",
+  "params": {
+   "det": 0.6,
+   "match": 0.9,
+   "buffer": 10
+  },
+  "keep_raw": true,
+  "resolved_params": {
+   "det": 0.6,
+   "match": 0.9,
+   "buffer": 10
+  }
+ },
+ "seed": null,
+ "git_commit": "1e2991c20493c94c021a70e86ebeb57eed9c763f-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-12-06 14:24:15"
+}

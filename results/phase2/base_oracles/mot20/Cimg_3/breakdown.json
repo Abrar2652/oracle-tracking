@@ -1,0 +1,72 @@
+{
+ "size": {
+  "small(<32^2)": {
+   "gt": 1000,
+   "recall": 11.1,
+   "IDSW": 0,
+   "IDR": 9.8,
+   "IDF1": 15.922
+  },
+  "medium(32^2-96^2)": {
+   "gt": 62925,
+   "recall": 87.566,
+   "IDSW": 190,
+   "IDR": 78.891,
+   "IDF1": 82.684
+  },
+  "large(>96^2)": {
+   "gt": 44615,
+   "recall": 96.152,
+   "IDSW": 100,
+   "IDR": 87.645,
+   "IDF1": 86.435
+  }
+ },
+ "occlusion": {
+  "none": {
+   "gt": 37331,
+   "recall": 96.828,
+   "IDSW": 29,
+   "IDR": 90.817
+  },
+  "partial": {
+   "gt": 51710,
+   "recall": 95.624,
+   "IDSW": 131,
+   "IDR": 86.289
+  },
+  "heavy": {
+   "gt": 19499,
+   "recall": 64.188,
+   "IDSW": 130,
+   "IDR": 52.926
+  }
+ },
+ "recovery": {
+  "1": {
+   "gaps": 85,
+   "reidentified": 77,
+   "rate": 90.588
+  },
+  "2-3": {
+   "gaps": 95,
+   "reidentified": 77,
+   "rate": 81.053
+  },
+  "4-10": {
+   "gaps": 118,
+   "reidentified": 25,
+   "rate": 21.186
+  },
+  "11-30": {
+   "gaps": 93,
+   "reidentified": 4,
+   "rate": 4.301
+  },
+  ">30": {
+   "gaps": 32,
+   "reidentified": 0,
+   "rate": 0.0
+  }
+ }
+}

@@ -1,0 +1,10 @@
+.env
+.venv/
+third_party/
+results/**/raw/
+*.pt
+__pycache__/
+*.log
+results/**/weights/
+results/**/coco_predictions.json
+*.npz

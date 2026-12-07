@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/uavdt/strongsort",
+ "run_id": "g20",
+ "method": "strongsort",
+ "dataset": "uavdt",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 60
+ }
+}

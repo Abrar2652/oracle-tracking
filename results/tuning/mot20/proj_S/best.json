@@ -1,0 +1,25 @@
+{
+ "method": "proj",
+ "dataset": "mot20",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.5,
+  "mu": 0.5
+ },
+ "val": {
+  "run_id": "g25",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.5,
+   "mu": 0.5
+  },
+  "HOTA": 64.3193785910766,
+  "MOTA": 85.38050488299245,
+  "IDF1": 74.8694298836088,
+  "AssA": 58.859734115901794,
+  "DetA": 70.56835688891884,
+  "IDSW": 832
+ }
+}

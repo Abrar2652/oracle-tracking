@@ -1,0 +1,9 @@
+{
+ "dancetrack/val_tune": {
+  "HOTA": 100.0,
+  "MOTA": 100.0,
+  "IDF1": 100.0,
+  "GT_dets": 132916,
+  "GT_ids": 152
+ }
+}

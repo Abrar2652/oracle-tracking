@@ -1,0 +1,25 @@
+{
+ "method": "strongsort",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.2,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g19",
+  "params": {
+   "det": 0.5,
+   "match": 0.2,
+   "buffer": 30
+  },
+  "HOTA": 61.732204062088925,
+  "MOTA": 69.73301501370231,
+  "IDF1": 75.13336444806966,
+  "AssA": 63.696163295191695,
+  "DetA": 60.06885384516223,
+  "IDSW": 1294
+ }
+}

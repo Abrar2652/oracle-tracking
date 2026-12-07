@@ -1,0 +1,34 @@
+{
+ "config": {
+  "exp": "tuning/uavdt/deepocsort_nocmc",
+  "run_id": "g21",
+  "method": "deepocsort_nocmc",
+  "dataset": "uavdt",
+  "split": "val",
+  "tag": "yolo11s",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 10
+  },
+  "model": null,
+  "keep_raw": false,
+  "device": "cpu",
+  "resolved_params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 10
+  }
+ },
+ "seed": null,
+ "git_commit": "80abd42176788b8faa1c8416b206740f74e63b52-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "NVIDIA RTX A5000",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-12-03 05:28:35"
+}

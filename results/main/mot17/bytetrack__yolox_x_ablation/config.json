@@ -1,0 +1,19 @@
+{
+ "exp": "main/mot17",
+ "run_id": "bytetrack__yolox_x_ablation",
+ "method": "bytetrack",
+ "dataset": "mot17",
+ "split": "val_half",
+ "tag": "yolox_x_ablation",
+ "params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 30
+ }
+}

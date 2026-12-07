@@ -1,0 +1,11 @@
+Method,Detector (ms),Association (ms),of which graph (ms),of which GCN (ms),Total (ms),End-to-end FPS
+"GCN-Track (P, paper-faithful)",11.6,13.19,8.89,2.27,24.8,40.3
+"GCN-Track (S, identity-supervised)",11.6,13.38,9.02,2.31,25.0,40.0
+"GCN-Track (P), buffer chosen on val",11.6,13.77,9.29,2.39,25.4,39.4
+"GCN-Track (S), buffer chosen on val",11.6,13.99,9.44,2.43,25.6,39.1
+"Internal: trained projection f, no GCN",11.6,2.34,0.00,0.00,13.9,71.8
+"Internal: raw detector feature, no GCN",11.6,1.73,0.00,0.00,13.3,75.1
+SORT,11.6,21.92,,,33.5,29.8
+ByteTrack,11.6,10.95,,,22.5,44.4
+OC-SORT,11.6,26.19,,,37.8,26.5
+BoT-SORT,11.6,21.11,,,32.7,30.6

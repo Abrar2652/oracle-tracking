@@ -1,0 +1,262 @@
+{
+ "visdrone": {
+  "GCN embedding (P) | gap 1": {
+   "embedding": "GCN embedding (P)",
+   "gap": 1,
+   "queries": 6757,
+   "top1": 8.16930590498742,
+   "chance": 8.367215912016887
+  },
+  "GCN embedding (P) | gap 10": {
+   "embedding": "GCN embedding (P)",
+   "gap": 10,
+   "queries": 5954,
+   "top1": 8.380920389654014,
+   "chance": 8.214110597349944
+  },
+  "GCN embedding (S) | gap 1": {
+   "embedding": "GCN embedding (S)",
+   "gap": 1,
+   "queries": 6757,
+   "top1": 36.27349415421045,
+   "chance": 8.367215912016887
+  },
+  "GCN embedding (S) | gap 10": {
+   "embedding": "GCN embedding (S)",
+   "gap": 10,
+   "queries": 5954,
+   "top1": 22.67383271750084,
+   "chance": 8.214110597349944
+  },
+  "GCN embedding (S, trained on within-frame graphs) | gap 1": {
+   "embedding": "GCN embedding (S, trained on within-frame graphs)",
+   "gap": 1,
+   "queries": 6757,
+   "top1": 56.104780227911796,
+   "chance": 8.367215912016887
+  },
+  "GCN embedding (S, trained on within-frame graphs) | gap 10": {
+   "embedding": "GCN embedding (S, trained on within-frame graphs)",
+   "gap": 10,
+   "queries": 5954,
+   "top1": 43.02989586832381,
+   "chance": 8.214110597349944
+  },
+  "raw detector feature | gap 1": {
+   "embedding": "raw detector feature",
+   "gap": 1,
+   "queries": 6757,
+   "top1": 93.76942430072518,
+   "chance": 8.367215912016887
+  },
+  "raw detector feature | gap 10": {
+   "embedding": "raw detector feature",
+   "gap": 10,
+   "queries": 5954,
+   "top1": 72.2707423580786,
+   "chance": 8.214110597349944
+  },
+  "trained projection f (S) | gap 1": {
+   "embedding": "trained projection f (S)",
+   "gap": 1,
+   "queries": 6757,
+   "top1": 86.87287257658724,
+   "chance": 8.367215912016887
+  },
+  "trained projection f (S) | gap 10": {
+   "embedding": "trained projection f (S)",
+   "gap": 10,
+   "queries": 5954,
+   "top1": 55.74403762176688,
+   "chance": 8.214110597349944
+  }
+ },
+ "mot17": {
+  "GCN embedding (P) | gap 1": {
+   "embedding": "GCN embedding (P)",
+   "gap": 1,
+   "queries": 1914,
+   "top1": 20.741901776384534,
+   "chance": 3.851583889659632
+  },
+  "GCN embedding (P) | gap 10": {
+   "embedding": "GCN embedding (P)",
+   "gap": 10,
+   "queries": 1667,
+   "top1": 12.89742051589682,
+   "chance": 3.709165268278369
+  },
+  "GCN embedding (S) | gap 1": {
+   "embedding": "GCN embedding (S)",
+   "gap": 1,
+   "queries": 1914,
+   "top1": 42.31974921630094,
+   "chance": 3.851583889659632
+  },
+  "GCN embedding (S) | gap 10": {
+   "embedding": "GCN embedding (S)",
+   "gap": 10,
+   "queries": 1667,
+   "top1": 28.734253149370126,
+   "chance": 3.709165268278369
+  },
+  "GCN embedding (S, trained on within-frame graphs) | gap 1": {
+   "embedding": "GCN embedding (S, trained on within-frame graphs)",
+   "gap": 1,
+   "queries": 1914,
+   "top1": 47.701149425287355,
+   "chance": 3.851583889659632
+  },
+  "GCN embedding (S, trained on within-frame graphs) | gap 10": {
+   "embedding": "GCN embedding (S, trained on within-frame graphs)",
+   "gap": 10,
+   "queries": 1667,
+   "top1": 36.23275344931014,
+   "chance": 3.709165268278369
+  },
+  "raw detector feature | gap 1": {
+   "embedding": "raw detector feature",
+   "gap": 1,
+   "queries": 1914,
+   "top1": 95.141065830721,
+   "chance": 3.851583889659632
+  },
+  "raw detector feature | gap 10": {
+   "embedding": "raw detector feature",
+   "gap": 10,
+   "queries": 1667,
+   "top1": 81.70365926814637,
+   "chance": 3.709165268278369
+  },
+  "trained projection f (S) | gap 1": {
+   "embedding": "trained projection f (S)",
+   "gap": 1,
+   "queries": 1914,
+   "top1": 95.71577847439916,
+   "chance": 3.851583889659632
+  },
+  "trained projection f (S) | gap 10": {
+   "embedding": "trained projection f (S)",
+   "gap": 10,
+   "queries": 1667,
+   "top1": 80.98380323935213,
+   "chance": 3.709165268278369
+  }
+ },
+ "mot20": {
+  "GCN embedding (P) | gap 1": {
+   "embedding": "GCN embedding (P)",
+   "gap": 1,
+   "queries": 19820,
+   "top1": 1.3471241170534813,
+   "chance": 0.8098894069467012
+  },
+  "GCN embedding (P) | gap 10": {
+   "embedding": "GCN embedding (P)",
+   "gap": 10,
+   "queries": 18580,
+   "top1": 1.1248654467169,
+   "chance": 0.8048109550972148
+  },
+  "GCN embedding (S) | gap 1": {
+   "embedding": "GCN embedding (S)",
+   "gap": 1,
+   "queries": 19820,
+   "top1": 45.600403632694245,
+   "chance": 0.8098894069467012
+  },
+  "GCN embedding (S) | gap 10": {
+   "embedding": "GCN embedding (S)",
+   "gap": 10,
+   "queries": 18580,
+   "top1": 12.78794402583423,
+   "chance": 0.8048109550972148
+  },
+  "raw detector feature | gap 1": {
+   "embedding": "raw detector feature",
+   "gap": 1,
+   "queries": 19820,
+   "top1": 99.38950554994955,
+   "chance": 0.8098894069467012
+  },
+  "raw detector feature | gap 10": {
+   "embedding": "raw detector feature",
+   "gap": 10,
+   "queries": 18580,
+   "top1": 78.90742734122712,
+   "chance": 0.8048109550972148
+  },
+  "trained projection f (S) | gap 1": {
+   "embedding": "trained projection f (S)",
+   "gap": 1,
+   "queries": 19820,
+   "top1": 96.7204843592331,
+   "chance": 0.8098894069467012
+  },
+  "trained projection f (S) | gap 10": {
+   "embedding": "trained projection f (S)",
+   "gap": 10,
+   "queries": 18580,
+   "top1": 42.29278794402583,
+   "chance": 0.8048109550972148
+  }
+ },
+ "uavdt": {
+  "GCN embedding (P) | gap 1": {
+   "embedding": "GCN embedding (P)",
+   "gap": 1,
+   "queries": 20763,
+   "top1": 3.0872224630352068,
+   "chance": 3.0349081123618156
+  },
+  "GCN embedding (P) | gap 10": {
+   "embedding": "GCN embedding (P)",
+   "gap": 10,
+   "queries": 19840,
+   "top1": 3.034274193548387,
+   "chance": 2.994877491981518
+  },
+  "GCN embedding (S) | gap 1": {
+   "embedding": "GCN embedding (S)",
+   "gap": 1,
+   "queries": 20763,
+   "top1": 31.4742570919424,
+   "chance": 3.0349081123618156
+  },
+  "GCN embedding (S) | gap 10": {
+   "embedding": "GCN embedding (S)",
+   "gap": 10,
+   "queries": 19840,
+   "top1": 16.683467741935484,
+   "chance": 2.994877491981518
+  },
+  "raw detector feature | gap 1": {
+   "embedding": "raw detector feature",
+   "gap": 1,
+   "queries": 20763,
+   "top1": 98.73332370081395,
+   "chance": 3.0349081123618156
+  },
+  "raw detector feature | gap 10": {
+   "embedding": "raw detector feature",
+   "gap": 10,
+   "queries": 19840,
+   "top1": 65.9274193548387,
+   "chance": 2.994877491981518
+  },
+  "trained projection f (S) | gap 1": {
+   "embedding": "trained projection f (S)",
+   "gap": 1,
+   "queries": 20763,
+   "top1": 93.35356162404277,
+   "chance": 3.0349081123618156
+  },
+  "trained projection f (S) | gap 10": {
+   "embedding": "trained projection f (S)",
+   "gap": 10,
+   "queries": 19840,
+   "top1": 50.90725806451613,
+   "chance": 2.994877491981518
+  }
+ }
+}

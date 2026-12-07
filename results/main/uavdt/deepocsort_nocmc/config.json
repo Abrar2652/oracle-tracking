@@ -1,0 +1,19 @@
+{
+ "exp": "main/uavdt",
+ "run_id": "deepocsort_nocmc",
+ "method": "deepocsort_nocmc",
+ "dataset": "uavdt",
+ "split": "test",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ }
+}

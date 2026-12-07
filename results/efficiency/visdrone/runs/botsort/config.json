@@ -1,0 +1,21 @@
+{
+ "dataset": "visdrone",
+ "split": "test-dev",
+ "tag": "yolo11s",
+ "keep_raw": false,
+ "exp": "efficiency/visdrone/runs",
+ "run_id": "botsort",
+ "method": "botsort",
+ "params": {
+  "det": 0.4,
+  "match": 0.7,
+  "buffer": 30
+ },
+ "force": true,
+ "threads": 1,
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.7,
+  "buffer": 30
+ }
+}

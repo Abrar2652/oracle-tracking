@@ -1,0 +1,25 @@
+{
+ "method": "bytetrack",
+ "dataset": "dancetrack",
+ "tuned_on": "val_tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.9,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g24",
+  "params": {
+   "det": 0.6,
+   "match": 0.9,
+   "buffer": 10
+  },
+  "HOTA": 42.73580131794252,
+  "MOTA": 86.66300520629571,
+  "IDF1": 46.33223595859137,
+  "AssA": 26.694133412888338,
+  "DetA": 68.74915597893161,
+  "IDSW": 1345
+ }
+}

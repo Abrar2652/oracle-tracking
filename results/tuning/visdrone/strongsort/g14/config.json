@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/visdrone/strongsort",
+ "run_id": "g14",
+ "method": "strongsort",
+ "dataset": "visdrone",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 60
+ }
+}

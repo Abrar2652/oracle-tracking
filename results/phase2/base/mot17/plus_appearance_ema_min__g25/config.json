@@ -1,0 +1,42 @@
+{
+ "exp": "base",
+ "name": "plus_appearance_ema_min__g25",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "keep_raw": false,
+ "extras": [],
+ "config": "plus_appearance_ema_min",
+ "grid": {
+  "det_high": 0.6,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "cfg": {
+  "det_high": 0.6,
+  "det_low": 0.1,
+  "birth_delta": 0.0,
+  "match": 0.9,
+  "match2": 0.5,
+  "buffer": 30,
+  "motion": "kalman",
+  "second_pass": true,
+  "app": "ema",
+  "fuse": "min",
+  "mu": 0.25,
+  "app_thresh": 0.25,
+  "prox_thresh": 0.5,
+  "ema": 0.9,
+  "cam": "none",
+  "class_aware": true,
+  "confirm": true,
+  "match3": 0.7,
+  "dedup": true,
+  "dedup_iou": 0.85,
+  "score_fuse": false,
+  "assoc": "base",
+  "pos": "model",
+  "solver": "limit",
+  "virt_scale": 0.1
+ }
+}

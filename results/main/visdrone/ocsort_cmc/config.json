@@ -1,0 +1,19 @@
+{
+ "exp": "main/visdrone",
+ "run_id": "ocsort_cmc",
+ "method": "ocsort_cmc",
+ "dataset": "visdrone",
+ "split": "test-dev",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 30
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 30
+ }
+}

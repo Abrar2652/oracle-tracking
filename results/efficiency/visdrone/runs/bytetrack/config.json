@@ -1,0 +1,21 @@
+{
+ "dataset": "visdrone",
+ "split": "test-dev",
+ "tag": "yolo11s",
+ "keep_raw": false,
+ "exp": "efficiency/visdrone/runs",
+ "run_id": "bytetrack",
+ "method": "bytetrack",
+ "params": {
+  "det": 0.5,
+  "match": 0.9,
+  "buffer": 30
+ },
+ "force": true,
+ "threads": 1,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.9,
+  "buffer": 30
+ }
+}

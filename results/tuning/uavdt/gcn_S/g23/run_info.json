@@ -1,0 +1,49 @@
+{
+ "config": {
+  "exp": "tuning/uavdt/gcn_S",
+  "run_id": "g23",
+  "method": "gcn",
+  "dataset": "uavdt",
+  "split": "val",
+  "tag": "yolo11s",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.25,
+   "mu": 0.75
+  },
+  "model": "results/models/uavdt/S_s0/gcn.pt",
+  "keep_raw": false,
+  "device": "cpu",
+  "resolved_params": {
+   "k": 8,
+   "r": 80.0,
+   "eps": 4.0,
+   "alpha": 0.01,
+   "beta": 0.1,
+   "gamma": 0.5,
+   "constant_edges": false,
+   "cos_gate": 0.35,
+   "iou_gate": 0.25,
+   "mu": 0.75,
+   "buffer": 3,
+   "det_thresh": 0.25,
+   "birth_thresh": 0.5,
+   "graph_mode": "joint",
+   "embed": "gcn",
+   "class_aware": true,
+   "input_size": 640,
+   "device": "cpu"
+  }
+ },
+ "seed": null,
+ "git_commit": "0b661d4699061b11755daf0dd7dbacf155686639-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "cpu",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 07:07:02"
+}

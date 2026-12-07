@@ -1,0 +1,25 @@
+{
+ "method": "ocsort_cmc",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.3,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g22",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 30
+  },
+  "HOTA": 48.82363900703562,
+  "MOTA": 67.39017132097042,
+  "IDF1": 55.08078019640676,
+  "AssA": 41.29129926307121,
+  "DetA": 58.148162295995164,
+  "IDSW": 1722
+ }
+}

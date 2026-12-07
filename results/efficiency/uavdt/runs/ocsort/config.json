@@ -1,0 +1,21 @@
+{
+ "dataset": "uavdt",
+ "split": "test",
+ "tag": "yolo11s",
+ "keep_raw": false,
+ "exp": "efficiency/uavdt/runs",
+ "run_id": "ocsort",
+ "method": "ocsort",
+ "params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ },
+ "force": true,
+ "threads": 1,
+ "resolved_params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ }
+}

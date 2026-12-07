@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Time per frame on UAVDT test: detector on one RTX A5000 at batch 1, association on one CPU thread.}
+\label{tab:efficiency_uavdt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Detector (ms) & Association (ms) & of which graph (ms) & of which GCN (ms) & Total (ms) & End-to-end FPS \\
+\midrule
+GCN-Track (P, paper-faithful) & 10.3 & 3.74 & 2.22 & 0.71 & 14.0 & 71.2 \\
+GCN-Track (S, identity-supervised) & 10.3 & 3.88 & 2.40 & 0.72 & 14.2 & 70.5 \\
+GCN-Track (P), buffer chosen on val & 10.3 & 3.90 & 2.35 & 0.73 & 14.2 & 70.4 \\
+GCN-Track (S), buffer chosen on val & 10.3 & 4.63 & 2.99 & 0.82 & 14.9 & 67.0 \\
+Internal: trained projection f, no GCN & 10.3 & 0.86 & 0.00 & 0.00 & 11.2 & 89.5 \\
+Internal: raw detector feature, no GCN & 10.3 & 0.63 & 0.00 & 0.00 & 10.9 & 91.4 \\
+SORT & 10.3 & 4.39 &  &  & 14.7 & 68.0 \\
+ByteTrack & 10.3 & 3.61 &  &  & 13.9 & 71.9 \\
+OC-SORT & 10.3 & 7.47 &  &  & 17.8 & 56.3 \\
+BoT-SORT & 10.3 & 7.32 &  &  & 17.6 & 56.7 \\
+StrongSORT & 10.3 & 16.58 &  &  & 26.9 & 37.2 \\
+Deep OC-SORT & 10.3 & 37.25 &  &  & 47.6 & 21.0 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

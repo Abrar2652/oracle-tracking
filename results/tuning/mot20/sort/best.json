@@ -1,0 +1,25 @@
+{
+ "method": "sort",
+ "dataset": "mot20",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.4,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g17",
+  "params": {
+   "det": 0.4,
+   "match": 0.4,
+   "buffer": 30
+  },
+  "HOTA": 70.29549137419467,
+  "MOTA": 85.68454026165469,
+  "IDF1": 86.72850791940108,
+  "AssA": 70.49705271846696,
+  "DetA": 70.29048507470101,
+  "IDSW": 302
+ }
+}

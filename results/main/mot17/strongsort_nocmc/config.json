@@ -1,0 +1,19 @@
+{
+ "exp": "main/mot17",
+ "run_id": "strongsort_nocmc",
+ "method": "strongsort_nocmc",
+ "dataset": "mot17",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 10
+ },
+ "keep_raw": true,
+ "resolved_params": {
+  "det": 0.4,
+  "match": 0.2,
+  "buffer": 10
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "method": "ocsort_cmc",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 30
+ },
+ "val": {
+  "run_id": "g04",
+  "params": {
+   "det": 0.3,
+   "match": 0.3,
+   "buffer": 30
+  },
+  "HOTA": 39.74406663769533,
+  "MOTA": 26.1229544695536,
+  "IDF1": 44.57805644860477,
+  "AssA": 54.41675159166308,
+  "DetA": 29.58204008361478,
+  "IDSW": 493
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "method": "sort",
+ "dataset": "dancetrack",
+ "tuned_on": "val_tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.4,
+  "match": 0.3,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g13",
+  "params": {
+   "det": 0.4,
+   "match": 0.3,
+   "buffer": 10
+  },
+  "HOTA": 44.91707826706726,
+  "MOTA": 86.73447891901652,
+  "IDF1": 44.23742514735082,
+  "AssA": 27.95978997016141,
+  "DetA": 72.55859756519955,
+  "IDSW": 1496
+ }
+}

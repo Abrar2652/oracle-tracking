@@ -1,0 +1,226 @@
+{
+ "visdrone": {
+  "Base - bytetrack": {
+   "point": 0.469,
+   "lo": -0.131,
+   "hi": 1.151,
+   "n_sequences": 17
+  },
+  "Base - ocsort": {
+   "point": -0.168,
+   "lo": -1.428,
+   "hi": 1.078,
+   "n_sequences": 17
+  },
+  "Base - botsort_nocmc": {
+   "point": -2.175,
+   "lo": -2.698,
+   "hi": -1.533,
+   "n_sequences": 17
+  },
+  "Base - raw": {
+   "point": -0.855,
+   "lo": -2.183,
+   "hi": 0.364,
+   "n_sequences": 17
+  },
+  "raw - gcn_S_s0": {
+   "point": 1.761,
+   "lo": 1.064,
+   "hi": 2.475,
+   "n_sequences": 17
+  },
+  "Base - gcn_S_s0": {
+   "point": 0.905,
+   "lo": -0.025,
+   "hi": 1.71,
+   "n_sequences": 17
+  },
+  "Base_cam - Base": {
+   "point": 3.006,
+   "lo": 1.721,
+   "hi": 4.484,
+   "n_sequences": 17
+  },
+  "Base_cam - botsort": {
+   "point": -2.253,
+   "lo": -3.101,
+   "hi": -1.419,
+   "n_sequences": 17
+  },
+  "Base_cam - bytetrack_cmc": {
+   "point": -2.403,
+   "lo": -3.369,
+   "hi": -1.425,
+   "n_sequences": 17
+  }
+ },
+ "mot17": {
+  "Base - bytetrack": {
+   "point": 0.442,
+   "lo": -1.18,
+   "hi": 1.014,
+   "n_sequences": 7
+  },
+  "Base - ocsort": {
+   "point": 1.317,
+   "lo": -0.203,
+   "hi": 3.483,
+   "n_sequences": 7
+  },
+  "Base - botsort_nocmc": {
+   "point": 0.149,
+   "lo": -0.901,
+   "hi": 2.145,
+   "n_sequences": 7
+  },
+  "Base - raw": {
+   "point": 4.911,
+   "lo": 1.608,
+   "hi": 6.136,
+   "n_sequences": 7
+  },
+  "raw - gcn_S_s0": {
+   "point": 0.548,
+   "lo": -0.096,
+   "hi": 2.547,
+   "n_sequences": 7
+  },
+  "Base - gcn_S_s0": {
+   "point": 5.459,
+   "lo": 3.097,
+   "hi": 7.06,
+   "n_sequences": 7
+  },
+  "Base_cam - Base": {
+   "point": 1.059,
+   "lo": -0.014,
+   "hi": 4.231,
+   "n_sequences": 7
+  },
+  "Base_cam - botsort": {
+   "point": 0.635,
+   "lo": -0.182,
+   "hi": 2.575,
+   "n_sequences": 7
+  },
+  "Base_cam - bytetrack_cmc": {
+   "point": 1.456,
+   "lo": -0.639,
+   "hi": 2.786,
+   "n_sequences": 7
+  }
+ },
+ "mot20": {
+  "Base - bytetrack": {
+   "point": 0.291,
+   "lo": -1.216,
+   "hi": 1.424,
+   "n_sequences": 4
+  },
+  "Base - ocsort": {
+   "point": 0.882,
+   "lo": -0.051,
+   "hi": 1.647,
+   "n_sequences": 4
+  },
+  "Base - botsort_nocmc": {
+   "point": 3.001,
+   "lo": 0.714,
+   "hi": 4.76,
+   "n_sequences": 4
+  },
+  "Base - raw": {
+   "point": 7.753,
+   "lo": 4.687,
+   "hi": 10.311,
+   "n_sequences": 4
+  },
+  "raw - gcn_S_s0": {
+   "point": 1.842,
+   "lo": 1.341,
+   "hi": 2.362,
+   "n_sequences": 4
+  },
+  "Base - gcn_S_s0": {
+   "point": 9.595,
+   "lo": 6.09,
+   "hi": 12.528,
+   "n_sequences": 4
+  },
+  "Base_cam - Base": {
+   "point": -0.037,
+   "lo": -0.196,
+   "hi": 0.646,
+   "n_sequences": 4
+  },
+  "Base_cam - botsort": {
+   "point": 3.059,
+   "lo": 1.222,
+   "hi": 4.355,
+   "n_sequences": 4
+  },
+  "Base_cam - bytetrack_cmc": {
+   "point": 0.345,
+   "lo": -0.135,
+   "hi": 1.259,
+   "n_sequences": 4
+  }
+ },
+ "uavdt": {
+  "Base - bytetrack": {
+   "point": 0.288,
+   "lo": -0.173,
+   "hi": 0.707,
+   "n_sequences": 20
+  },
+  "Base - ocsort": {
+   "point": 2.301,
+   "lo": 1.081,
+   "hi": 3.487,
+   "n_sequences": 20
+  },
+  "Base - botsort_nocmc": {
+   "point": -0.449,
+   "lo": -1.112,
+   "hi": 0.081,
+   "n_sequences": 20
+  },
+  "Base - raw": {
+   "point": 4.939,
+   "lo": 3.492,
+   "hi": 6.292,
+   "n_sequences": 20
+  },
+  "raw - gcn_S_s0": {
+   "point": 0.84,
+   "lo": 0.057,
+   "hi": 1.737,
+   "n_sequences": 20
+  },
+  "Base - gcn_S_s0": {
+   "point": 5.78,
+   "lo": 4.476,
+   "hi": 7.141,
+   "n_sequences": 20
+  },
+  "Base_cam - Base": {
+   "point": 0.303,
+   "lo": -0.079,
+   "hi": 0.8,
+   "n_sequences": 20
+  },
+  "Base_cam - botsort": {
+   "point": -0.014,
+   "lo": -0.541,
+   "hi": 0.406,
+   "n_sequences": 20
+  },
+  "Base_cam - bytetrack_cmc": {
+   "point": 0.351,
+   "lo": -0.025,
+   "hi": 0.737,
+   "n_sequences": 20
+  }
+ }
+}

@@ -1,0 +1,730 @@
+{
+ "visdrone": {
+  "base": {
+   "HOTA": 40.875,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "run": "base__g20",
+   "n_sequences": 7,
+   "AssA": 59.79,
+   "DetA": 28.26,
+   "IDF1": 46.35,
+   "Recall": 38.45,
+   "Precision": 77.57
+  },
+  "cam_test": {
+   "HOTA": 43.037,
+   "gain": 2.162,
+   "lo": 0.248,
+   "hi": 4.45,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "run": "cam_test__g21",
+   "n_sequences": 7,
+   "AssA": 63.07,
+   "DetA": 29.68,
+   "IDF1": 49.65,
+   "Recall": 40.87,
+   "Precision": 77.02
+  },
+  "Cimg": {
+   "HOTA": 43.026,
+   "gain": 2.151,
+   "lo": 0.252,
+   "hi": 4.44,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.9,
+    "buffer": 30
+   },
+   "run": "Cimg__g21",
+   "n_sequences": 7,
+   "AssA": 63.06,
+   "DetA": 29.67,
+   "IDF1": 49.63,
+   "Recall": 40.82,
+   "Precision": 77.06
+  },
+  "Cgt": {
+   "HOTA": 42.986,
+   "gain": 2.11,
+   "lo": -1.283,
+   "hi": 5.899,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "run": "Cgt__g10",
+   "n_sequences": 7,
+   "AssA": 60.32,
+   "DetA": 31.07,
+   "IDF1": 50.33,
+   "Recall": 46.04,
+   "Precision": 69.64
+  },
+  "B": {
+   "HOTA": 43.647,
+   "gain": 2.772,
+   "lo": 0.375,
+   "hi": 5.67,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "run": "B__g10",
+   "n_sequences": 7,
+   "AssA": 62.63,
+   "DetA": 30.81,
+   "IDF1": 51.99,
+   "Recall": 45.23,
+   "Precision": 70.48
+  },
+  "B_on_C": {
+   "HOTA": 44.881,
+   "gain": 4.006,
+   "lo": 1.147,
+   "hi": 7.503,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "run": "B_on_C__g11",
+   "n_sequences": 7,
+   "AssA": 64.81,
+   "DetA": 31.47,
+   "IDF1": 53.87,
+   "Recall": 46.71,
+   "Precision": 69.82
+  },
+  "Ball": {
+   "HOTA": 44.59,
+   "gain": 3.715,
+   "lo": 0.092,
+   "hi": 7.799,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "run": "Ball__g07",
+   "n_sequences": 7,
+   "AssA": 63.42,
+   "DetA": 31.73,
+   "IDF1": 54.13,
+   "Recall": 46.49,
+   "Precision": 72.94
+  },
+  "Ball_on_C": {
+   "HOTA": 44.433,
+   "gain": 3.558,
+   "lo": 0.013,
+   "hi": 7.653,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 1000000000
+   },
+   "run": "Ball_on_C__g11",
+   "n_sequences": 7,
+   "AssA": 63.45,
+   "DetA": 31.49,
+   "IDF1": 54.02,
+   "Recall": 46.59,
+   "Precision": 71.69
+  },
+  "A_ids": {
+   "HOTA": 46.158,
+   "gain": 5.282,
+   "lo": 2.901,
+   "hi": 8.357,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.8,
+    "buffer": 10
+   },
+   "run": "A_ids__g04",
+   "n_sequences": 7,
+   "AssA": 67.88,
+   "DetA": 31.73,
+   "IDF1": 56.04,
+   "Recall": 46.87,
+   "Precision": 70.45
+  },
+  "A": {
+   "HOTA": 48.82,
+   "gain": 7.945,
+   "lo": 5.185,
+   "hi": 11.497,
+   "grid": {
+    "det_high": 0.4,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "run": "A__g08",
+   "n_sequences": 7,
+   "AssA": 69.18,
+   "DetA": 34.86,
+   "IDF1": 61.41,
+   "Recall": 53.12,
+   "Precision": 72.92
+  }
+ },
+ "mot17": {
+  "base": {
+   "HOTA": 62.29,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "base__g25",
+   "n_sequences": 7,
+   "AssA": 72.63,
+   "DetA": 54.55,
+   "IDF1": 73.52,
+   "Recall": 70.91,
+   "Precision": 89.5
+  },
+  "cam_test": {
+   "HOTA": 62.775,
+   "gain": 0.485,
+   "lo": -0.389,
+   "hi": 2.485,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "cam_test__g25",
+   "n_sequences": 7,
+   "AssA": 73.49,
+   "DetA": 54.74,
+   "IDF1": 74.95,
+   "Recall": 71.18,
+   "Precision": 89.57
+  },
+  "Cimg": {
+   "HOTA": 62.823,
+   "gain": 0.534,
+   "lo": -0.274,
+   "hi": 2.578,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "Cimg__g25",
+   "n_sequences": 7,
+   "AssA": 73.57,
+   "DetA": 54.77,
+   "IDF1": 74.9,
+   "Recall": 71.22,
+   "Precision": 89.6
+  },
+  "Cgt": {
+   "HOTA": 62.574,
+   "gain": 0.285,
+   "lo": -1.295,
+   "hi": 3.223,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "run": "Cgt__g17",
+   "n_sequences": 7,
+   "AssA": 72.1,
+   "DetA": 55.66,
+   "IDF1": 74.31,
+   "Recall": 75.07,
+   "Precision": 84.93
+  },
+  "B": {
+   "HOTA": 62.747,
+   "gain": 0.458,
+   "lo": -0.084,
+   "hi": 2.188,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "run": "B__g27",
+   "n_sequences": 7,
+   "AssA": 73.75,
+   "DetA": 54.45,
+   "IDF1": 75.11,
+   "Recall": 70.97,
+   "Precision": 89.47
+  },
+  "B_on_C": {
+   "HOTA": 62.984,
+   "gain": 0.694,
+   "lo": -0.23,
+   "hi": 3.157,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "B_on_C__g25",
+   "n_sequences": 7,
+   "AssA": 73.99,
+   "DetA": 54.69,
+   "IDF1": 75.7,
+   "Recall": 71.28,
+   "Precision": 89.78
+  },
+  "Ball": {
+   "HOTA": 64.342,
+   "gain": 2.053,
+   "lo": 0.674,
+   "hi": 4.051,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "Ball__g25",
+   "n_sequences": 7,
+   "AssA": 76.53,
+   "DetA": 55.03,
+   "IDF1": 77.95,
+   "Recall": 71.27,
+   "Precision": 91.88
+  },
+  "Ball_on_C": {
+   "HOTA": 64.319,
+   "gain": 2.03,
+   "lo": 0.666,
+   "hi": 3.89,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "run": "Ball_on_C__g26",
+   "n_sequences": 7,
+   "AssA": 76.48,
+   "DetA": 55.03,
+   "IDF1": 77.96,
+   "Recall": 71.29,
+   "Precision": 91.82
+  },
+  "A_ids": {
+   "HOTA": 65.221,
+   "gain": 2.932,
+   "lo": 1.839,
+   "hi": 4.787,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "run": "A_ids__g24",
+   "n_sequences": 7,
+   "AssA": 77.78,
+   "DetA": 55.67,
+   "IDF1": 80.34,
+   "Recall": 73.27,
+   "Precision": 89.41
+  },
+  "A": {
+   "HOTA": 66.093,
+   "gain": 3.803,
+   "lo": 2.73,
+   "hi": 6.485,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "run": "A__g32",
+   "n_sequences": 7,
+   "AssA": 78.11,
+   "DetA": 56.97,
+   "IDF1": 82.15,
+   "Recall": 75.98,
+   "Precision": 89.69
+  }
+ },
+ "mot20": {
+  "base": {
+   "HOTA": 71.507,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "run": "base__g29",
+   "n_sequences": 4,
+   "AssA": 72.13,
+   "DetA": 71.07,
+   "IDF1": 88.4,
+   "Recall": 90.57,
+   "Precision": 96.34
+  },
+  "cam_test": {
+   "HOTA": 71.575,
+   "gain": 0.068,
+   "lo": 0.044,
+   "hi": 0.131,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "run": "cam_test__g30",
+   "n_sequences": 4,
+   "AssA": 72.29,
+   "DetA": 71.05,
+   "IDF1": 88.63,
+   "Recall": 90.59,
+   "Precision": 96.31
+  },
+  "Cimg": {
+   "HOTA": 71.431,
+   "gain": -0.076,
+   "lo": -0.187,
+   "hi": 0.215,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 30
+   },
+   "run": "Cimg__g29",
+   "n_sequences": 4,
+   "AssA": 72.0,
+   "DetA": 71.04,
+   "IDF1": 88.37,
+   "Recall": 90.56,
+   "Precision": 96.33
+  },
+  "Cgt": {
+   "HOTA": 71.574,
+   "gain": 0.068,
+   "lo": -0.131,
+   "hi": 0.305,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "run": "Cgt__g30",
+   "n_sequences": 4,
+   "AssA": 72.28,
+   "DetA": 71.06,
+   "IDF1": 88.59,
+   "Recall": 90.58,
+   "Precision": 96.31
+  },
+  "B": {
+   "HOTA": 72.665,
+   "gain": 1.158,
+   "lo": 0.264,
+   "hi": 1.59,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "run": "B__g27",
+   "n_sequences": 4,
+   "AssA": 74.17,
+   "DetA": 71.35,
+   "IDF1": 90.7,
+   "Recall": 90.6,
+   "Precision": 96.37
+  },
+  "B_on_C": {
+   "HOTA": 72.43,
+   "gain": 0.923,
+   "lo": 0.365,
+   "hi": 1.189,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "run": "B_on_C__g27",
+   "n_sequences": 4,
+   "AssA": 73.68,
+   "DetA": 71.37,
+   "IDF1": 90.3,
+   "Recall": 90.6,
+   "Precision": 96.38
+  },
+  "Ball": {
+   "HOTA": 72.376,
+   "gain": 0.869,
+   "lo": 0.42,
+   "hi": 1.039,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "Ball__g13",
+   "n_sequences": 4,
+   "AssA": 73.57,
+   "DetA": 71.38,
+   "IDF1": 89.54,
+   "Recall": 91.16,
+   "Precision": 95.84
+  },
+  "Ball_on_C": {
+   "HOTA": 72.368,
+   "gain": 0.861,
+   "lo": 0.353,
+   "hi": 1.053,
+   "grid": {
+    "det_high": 0.5,
+    "match": 0.7,
+    "buffer": 30
+   },
+   "run": "Ball_on_C__g13",
+   "n_sequences": 4,
+   "AssA": 73.55,
+   "DetA": 71.38,
+   "IDF1": 89.51,
+   "Recall": 91.15,
+   "Precision": 95.85
+  },
+  "A_ids": {
+   "HOTA": 74.823,
+   "gain": 3.316,
+   "lo": 1.453,
+   "hi": 4.032,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "run": "A_ids__g32",
+   "n_sequences": 4,
+   "AssA": 78.08,
+   "DetA": 71.85,
+   "IDF1": 93.66,
+   "Recall": 90.86,
+   "Precision": 96.69
+  },
+  "A": {
+   "HOTA": 75.651,
+   "gain": 4.145,
+   "lo": 2.269,
+   "hi": 4.885,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 10
+   },
+   "run": "A__g32",
+   "n_sequences": 4,
+   "AssA": 78.72,
+   "DetA": 72.85,
+   "IDF1": 94.62,
+   "Recall": 92.62,
+   "Precision": 96.75
+  }
+ },
+ "uavdt": {
+  "base": {
+   "HOTA": 65.117,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 60
+   },
+   "run": "base__g26",
+   "n_sequences": 6,
+   "AssA": 69.44,
+   "DetA": 61.26,
+   "IDF1": 80.59,
+   "Recall": 85.97,
+   "Precision": 85.99
+  },
+  "cam_test": {
+   "HOTA": 64.792,
+   "gain": -0.325,
+   "lo": -0.715,
+   "hi": 0.069,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "run": "cam_test__g34",
+   "n_sequences": 6,
+   "AssA": 68.87,
+   "DetA": 61.15,
+   "IDF1": 80.08,
+   "Recall": 85.88,
+   "Precision": 85.86
+  },
+  "Cimg": {
+   "HOTA": 65.116,
+   "gain": -0.001,
+   "lo": -0.544,
+   "hi": 0.226,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.9,
+    "buffer": 60
+   },
+   "run": "Cimg__g34",
+   "n_sequences": 6,
+   "AssA": 69.56,
+   "DetA": 61.14,
+   "IDF1": 80.62,
+   "Recall": 85.88,
+   "Precision": 85.85
+  },
+  "Cgt": {
+   "HOTA": 64.554,
+   "gain": -0.563,
+   "lo": -1.045,
+   "hi": -0.245,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 60
+   },
+   "run": "Cgt__g30",
+   "n_sequences": 6,
+   "AssA": 68.37,
+   "DetA": 61.15,
+   "IDF1": 79.62,
+   "Recall": 85.92,
+   "Precision": 85.91
+  },
+  "B": {
+   "HOTA": 66.669,
+   "gain": 1.552,
+   "lo": 0.671,
+   "hi": 2.434,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "run": "B__g31",
+   "n_sequences": 6,
+   "AssA": 72.81,
+   "DetA": 61.21,
+   "IDF1": 84.24,
+   "Recall": 86.02,
+   "Precision": 85.93
+  },
+  "B_on_C": {
+   "HOTA": 66.61,
+   "gain": 1.493,
+   "lo": 0.672,
+   "hi": 2.441,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.8,
+    "buffer": 1000000000
+   },
+   "run": "B_on_C__g31",
+   "n_sequences": 6,
+   "AssA": 72.69,
+   "DetA": 61.2,
+   "IDF1": 84.09,
+   "Recall": 85.99,
+   "Precision": 85.9
+  },
+  "Ball": {
+   "HOTA": 67.251,
+   "gain": 2.134,
+   "lo": 1.193,
+   "hi": 3.336,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "run": "Ball__g27",
+   "n_sequences": 6,
+   "AssA": 73.68,
+   "DetA": 61.53,
+   "IDF1": 85.45,
+   "Recall": 85.94,
+   "Precision": 86.48
+  },
+  "Ball_on_C": {
+   "HOTA": 67.304,
+   "gain": 2.187,
+   "lo": 1.194,
+   "hi": 3.574,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 1000000000
+   },
+   "run": "Ball_on_C__g27",
+   "n_sequences": 6,
+   "AssA": 73.81,
+   "DetA": 61.52,
+   "IDF1": 85.62,
+   "Recall": 85.93,
+   "Precision": 86.45
+  },
+  "A_ids": {
+   "HOTA": 68.552,
+   "gain": 3.435,
+   "lo": 2.341,
+   "hi": 5.398,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "run": "A_ids__g24",
+   "n_sequences": 6,
+   "AssA": 76.3,
+   "DetA": 61.73,
+   "IDF1": 86.14,
+   "Recall": 86.32,
+   "Precision": 86.12
+  },
+  "A": {
+   "HOTA": 69.874,
+   "gain": 4.757,
+   "lo": 3.454,
+   "hi": 7.592,
+   "grid": {
+    "det_high": 0.6,
+    "match": 0.7,
+    "buffer": 10
+   },
+   "run": "A__g24",
+   "n_sequences": 6,
+   "AssA": 77.06,
+   "DetA": 63.51,
+   "IDF1": 87.96,
+   "Recall": 89.52,
+   "Precision": 86.51
+  }
+ }
+}

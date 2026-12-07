@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/botsort",
+ "run_id": "g23",
+ "method": "botsort",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ }
+}

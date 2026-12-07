@@ -1,0 +1,36 @@
+{
+ "exp": "tuning/visdrone/proj_S",
+ "run_id": "g15",
+ "method": "proj",
+ "dataset": "visdrone",
+ "split": "val",
+ "tag": "yolo11s",
+ "params": {
+  "birth_thresh": 0.4,
+  "det_thresh": 0.4,
+  "mu": 0.25
+ },
+ "model": "results/models/visdrone/S_s0/gcn.pt",
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "k": 8,
+  "r": 80.0,
+  "eps": 4.0,
+  "alpha": 0.01,
+  "beta": 0.1,
+  "gamma": 0.5,
+  "constant_edges": false,
+  "cos_gate": 0.35,
+  "iou_gate": 0.25,
+  "mu": 0.25,
+  "buffer": 3,
+  "det_thresh": 0.4,
+  "birth_thresh": 0.4,
+  "graph_mode": "joint",
+  "embed": "proj",
+  "class_aware": true,
+  "input_size": 640,
+  "device": "cpu"
+ }
+}

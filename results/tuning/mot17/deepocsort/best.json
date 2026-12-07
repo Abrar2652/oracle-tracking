@@ -1,0 +1,25 @@
+{
+ "method": "deepocsort",
+ "dataset": "mot17",
+ "tuned_on": "tune",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.5,
+  "match": 0.4,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g26",
+  "params": {
+   "det": 0.5,
+   "match": 0.4,
+   "buffer": 60
+  },
+  "HOTA": 61.419616858961255,
+  "MOTA": 60.48342211974239,
+  "IDF1": 73.40610953123566,
+  "AssA": 72.48194101974067,
+  "DetA": 53.10905408206374,
+  "IDSW": 78
+ }
+}

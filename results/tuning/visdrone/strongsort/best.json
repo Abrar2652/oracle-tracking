@@ -1,0 +1,25 @@
+{
+ "method": "strongsort",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 10
+ },
+ "val": {
+  "run_id": "g03",
+  "params": {
+   "det": 0.3,
+   "match": 0.3,
+   "buffer": 10
+  },
+  "HOTA": 40.732257151013535,
+  "MOTA": 24.00228208838918,
+  "IDF1": 47.39252875513181,
+  "AssA": 55.96250486828901,
+  "DetA": 30.141981219067148,
+  "IDSW": 685
+ }
+}

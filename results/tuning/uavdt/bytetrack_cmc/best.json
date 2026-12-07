@@ -1,0 +1,25 @@
+{
+ "method": "bytetrack_cmc",
+ "dataset": "uavdt",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "det": 0.6,
+  "match": 0.8,
+  "buffer": 60
+ },
+ "val": {
+  "run_id": "g23",
+  "params": {
+   "det": 0.6,
+   "match": 0.8,
+   "buffer": 60
+  },
+  "HOTA": 64.50569440371248,
+  "MOTA": 71.93547302409253,
+  "IDF1": 80.0404627931972,
+  "AssA": 68.46665923750156,
+  "DetA": 60.98271375081731,
+  "IDSW": 252
+ }
+}

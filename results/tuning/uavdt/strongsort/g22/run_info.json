@@ -1,0 +1,34 @@
+{
+ "config": {
+  "exp": "tuning/uavdt/strongsort",
+  "run_id": "g22",
+  "method": "strongsort",
+  "dataset": "uavdt",
+  "split": "val",
+  "tag": "yolo11s",
+  "params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 30
+  },
+  "model": null,
+  "keep_raw": false,
+  "device": "cpu",
+  "resolved_params": {
+   "det": 0.5,
+   "match": 0.3,
+   "buffer": 30
+  }
+ },
+ "seed": null,
+ "git_commit": "0b661d4699061b11755daf0dd7dbacf155686639-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "cpu",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 07:27:04"
+}

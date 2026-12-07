@@ -1,0 +1,21 @@
+{
+ "exp": "tuning/mot17/strongsort",
+ "run_id": "g03",
+ "method": "strongsort",
+ "dataset": "mot17",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 10
+ },
+ "model": null,
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "det": 0.3,
+  "match": 0.3,
+  "buffer": 10
+ }
+}

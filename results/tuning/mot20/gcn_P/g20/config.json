@@ -1,0 +1,36 @@
+{
+ "exp": "tuning/mot20/gcn_P",
+ "run_id": "g20",
+ "method": "gcn",
+ "dataset": "mot20",
+ "split": "tune",
+ "tag": "yolo11s",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.1,
+  "mu": 0.75
+ },
+ "model": "results/models/mot20/P_s0/gcn.pt",
+ "keep_raw": false,
+ "device": "cpu",
+ "resolved_params": {
+  "k": 8,
+  "r": 80.0,
+  "eps": 4.0,
+  "alpha": 0.01,
+  "beta": 0.1,
+  "gamma": 0.5,
+  "constant_edges": false,
+  "cos_gate": 0.35,
+  "iou_gate": 0.25,
+  "mu": 0.75,
+  "buffer": 3,
+  "det_thresh": 0.1,
+  "birth_thresh": 0.5,
+  "graph_mode": "joint",
+  "embed": "gcn",
+  "class_aware": true,
+  "input_size": 640,
+  "device": "cpu"
+ }
+}

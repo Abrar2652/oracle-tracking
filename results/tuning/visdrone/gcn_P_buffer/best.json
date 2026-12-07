@@ -1,0 +1,27 @@
+{
+ "method": "gcn",
+ "dataset": "visdrone",
+ "tuned_on": "val",
+ "criterion": "HOTA",
+ "params": {
+  "birth_thresh": 0.5,
+  "det_thresh": 0.25,
+  "mu": 0.25,
+  "buffer": 3
+ },
+ "val": {
+  "run_id": "g00",
+  "params": {
+   "birth_thresh": 0.5,
+   "det_thresh": 0.25,
+   "mu": 0.25,
+   "buffer": 3
+  },
+  "HOTA": 39.600627635235945,
+  "MOTA": 26.550150283869534,
+  "IDF1": 43.601594750026464,
+  "AssA": 53.277939760303084,
+  "DetA": 29.969960309133718,
+  "IDSW": 572
+ }
+}

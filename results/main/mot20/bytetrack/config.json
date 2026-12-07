@@ -1,0 +1,19 @@
+{
+ "dataset": "mot20",
+ "split": "val_half",
+ "tag": "yolo11s",
+ "keep_raw": true,
+ "exp": "main/mot20",
+ "run_id": "bytetrack",
+ "method": "bytetrack",
+ "params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 30
+ },
+ "resolved_params": {
+  "det": 0.6,
+  "match": 0.7,
+  "buffer": 30
+ }
+}

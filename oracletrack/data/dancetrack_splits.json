@@ -1,0 +1,33 @@
+{
+ "source": "DanceTrack val (HuggingFace noahcao/dancetrack val.zip), 25 sequences sorted by name",
+ "rule": "val_tune = sorted[0::2], val_report = sorted[1::2]",
+ "val_tune": [
+  "dancetrack0004",
+  "dancetrack0007",
+  "dancetrack0014",
+  "dancetrack0019",
+  "dancetrack0026",
+  "dancetrack0034",
+  "dancetrack0041",
+  "dancetrack0047",
+  "dancetrack0063",
+  "dancetrack0073",
+  "dancetrack0079",
+  "dancetrack0090",
+  "dancetrack0097"
+ ],
+ "val_report": [
+  "dancetrack0005",
+  "dancetrack0010",
+  "dancetrack0018",
+  "dancetrack0025",
+  "dancetrack0030",
+  "dancetrack0035",
+  "dancetrack0043",
+  "dancetrack0058",
+  "dancetrack0065",
+  "dancetrack0077",
+  "dancetrack0081",
+  "dancetrack0094"
+ ]
+}

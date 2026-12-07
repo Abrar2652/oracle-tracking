@@ -1,0 +1,32 @@
+{
+ "config": {
+  "dataset": "visdrone",
+  "split": "test-dev",
+  "tag": "yolo11s",
+  "keep_raw": true,
+  "exp": "main/visdrone",
+  "run_id": "bytetrack",
+  "method": "bytetrack",
+  "params": {
+   "det": 0.5,
+   "match": 0.9,
+   "buffer": 30
+  },
+  "resolved_params": {
+   "det": 0.5,
+   "match": 0.9,
+   "buffer": 30
+  }
+ },
+ "seed": null,
+ "git_commit": "0b661d4699061b11755daf0dd7dbacf155686639-dirty",
+ "hardware": {
+  "host_class": "shared 8x RTX A5000 node",
+  "gpu": "cpu",
+  "cpu": "x86_64",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.13"
+ },
+ "time": "2026-11-22 08:02:42"
+}

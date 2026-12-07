@@ -1,0 +1,47 @@
+dataset,tracker,camera_motion_compensation,HOTA,AssA,IDF1,IDSW
+visdrone,Base,off,40.88,59.79,46.35,178
+visdrone,Base,on (image),43.04,63.07,49.65,73
+visdrone,bytetrack,off,39.65,57.43,46.22,173
+visdrone,bytetrack,on,42.31,58.85,49.69,182
+visdrone,ocsort,off,37.83,50.16,41.76,639
+visdrone,ocsort,on,39.74,54.42,44.58,493
+visdrone,botsort,off,40.09,55.58,46.46,378
+visdrone,botsort,on,42.72,60.69,49.71,249
+visdrone,deepocsort,off,38.09,50.87,42.09,627
+visdrone,deepocsort,on,39.95,54.86,45.23,495
+visdrone,strongsort,off,39.06,52.29,44.22,834
+visdrone,strongsort,on,40.73,55.96,47.39,685
+mot17,Base,off,62.29,72.63,73.52,68
+mot17,Base,on (image),62.77,73.49,74.95,57
+mot17,bytetrack,off,61.69,71.78,73.12,77
+mot17,bytetrack,on,62.42,71.85,74.5,70
+mot17,ocsort,off,60.46,70.73,71.5,100
+mot17,ocsort,on,61.21,70.74,73.4,153
+mot17,botsort,off,62.63,74.46,74.45,77
+mot17,botsort,on,63.13,75.11,75.29,58
+mot17,deepocsort,off,60.89,71.62,72.18,91
+mot17,deepocsort,on,61.42,72.48,73.41,78
+mot17,strongsort,off,60.87,70.55,72.9,152
+mot17,strongsort,on,60.88,71.33,73.21,99
+mot20,Base,off,71.51,72.13,88.4,186
+mot20,Base,on (image),71.57,72.29,88.63,183
+mot20,bytetrack,off,70.7,71.48,87.81,206
+mot20,bytetrack,on,70.64,71.3,87.77,216
+mot20,ocsort,off,70.2,70.23,86.36,350
+mot20,ocsort,on,64.74,60.81,78.09,618
+mot20,botsort,off,68.83,67.13,84.35,375
+mot20,botsort,on,68.66,66.95,84.24,398
+mot20,deepocsort,off,69.97,70.05,86.42,257
+mot20,strongsort,off,69.83,69.91,85.87,346
+uavdt,Base,off,65.12,69.44,80.59,280
+uavdt,Base,on (image),64.79,68.87,80.08,289
+uavdt,bytetrack,off,64.84,69.3,80.7,226
+uavdt,bytetrack,on,64.51,68.47,80.04,252
+uavdt,ocsort,off,62.6,65.88,77.29,333
+uavdt,ocsort,on,48.82,41.29,55.08,1722
+uavdt,botsort,off,64.37,67.49,79.26,316
+uavdt,botsort,on,64.35,67.45,78.98,331
+uavdt,deepocsort,off,62.43,65.56,77.0,352
+uavdt,deepocsort,on,48.93,41.46,55.28,1694
+uavdt,strongsort,off,61.72,63.61,74.46,830
+uavdt,strongsort,on,61.73,63.7,75.13,1294
